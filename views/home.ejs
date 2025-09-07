@@ -1,0 +1,12 @@
+<%- include('partials/header') %>
+<section class="hero"><div class="hero-bg"></div><div class="container hero-inner">
+<div class="hero-content">
+<h1 class="headline">Praxis. Tempo. <span>MTV 1881</span></h1>
+<p class="tagline">Startseite – kurze Erklärung, Bilder/Videos aus Training & Spielen.</p>
+<div class="cta"><a class="btn btn-primary" href="/explorer">Prinzipien-Explorer</a><a class="btn btn-secondary" href="/drills">Übungsdatenbank</a></div>
+</div>
+<img src="/img/mtv_logo.png" class="hero-logo" alt="MTV 1881 Logo"/>
+</div></section>
+<section class="container cards"><h2 class="section-title">Top-Prinzipien</h2>
+<div class="grid"><% principles.forEach(p=>{ %><a class="card" href="/principle/<%= p.id %>"><h3><%= p.title %></h3><p><%= p.explanation_short %></p><div class="meta"><span class="tag">Phase: <%= p.phase %></span></div></a><% }) %></div>
+</section><%- include('partials/footer') %>

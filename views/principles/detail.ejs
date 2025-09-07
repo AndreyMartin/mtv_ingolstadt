@@ -1,0 +1,29 @@
+<%- include('../partials/header') %>
+<section class="container narrow"><h1 class="page-title"><%= p.title %></h1><p class="muted"><%= p.explanation_short %></p>
+<h3>Kurzerklärung</h3><p><%= p.kurzerklärung %></p>
+<h3>Leitbilder</h3><ul><% p.leitbilder.forEach(x=>{ %><li><%= x %></li><% }) %></ul>
+<% Object.keys(p.ages_detail).forEach(age=>{ const sec=p.ages_detail[age]; %>
+<section class="age-block"><h2><%= age %>-Jugend</h2>
+<div class="two-col">
+<div><h4>Coaching-Schwerpunkte</h4><ul><% (sec.coaching_schwerpunkte||[]).forEach(x=>{ %><li><%= x %></li><% }) %></ul>
+<h4>Coachingfragen</h4><ul><% (sec.coachingfragen||[]).forEach(x=>{ %><li><%= x %></li><% }) %></ul></div>
+<div><h4>Vorteile</h4><ul><% (sec.vorteile||[]).forEach(x=>{ %><li><%= x %></li><% }) %></ul>
+<h4>Stolpersteine</h4><ul><% (sec.nachteile||[]).forEach(x=>{ %><li><%= x %></li><% }) %></ul></div>
+</div>
+<h4>Spielformen</h4><div class="sf-list"><% (sec.spielformen||[]).forEach((sf, index)=>{ %>
+<article class="sf-card"><div class="sf-media"><div class="media ph"></div></div>
+<div class="sf-body"><h5><%= index + 1 %>. <%= sf.titel %></h5>
+<p><strong>Organisation:</strong> <%= sf.organisation %></p>
+<p><strong>Ablauf:</strong> <%= sf.ablauf %></p>
+<p><strong>Regeln:</strong></p>
+<ul><% (sf.regeln||[]).forEach(regel=>{ %><li><%= regel.replace(/•/g, '') %></li><% }) %></ul>
+<p><strong>Wertung:</strong></p>
+<ul><% (sf.wertung||[]).forEach(wertung=>{ %><li><%= wertung.replace(/•/g, '') %></li><% }) %></ul>
+<p><strong>Coachingpunkte:</strong></p>
+<ul><% (sf.coachingpunkte||[]).forEach(coachingpunkt=>{ %><li><%= coachingpunkt.replace(/•/g, '') %></li><% }) %></ul>
+<p><strong>Varianten:</strong></p>
+<ul><% (sf.varianten||[]).forEach(variante=>{ %><li><%= variante.replace(/•/g, '') %></li><% }) %></ul>
+<% if(sf.aktion_ende) { %><p><strong>Aktion zu Ende:</strong> <%= sf.aktion_ende %></p><% } %>
+<% if(sf.wechsel) { %><p><strong>Wechsel:</strong> <%= sf.wechsel %></p><% } %></div></article>
+<% }) %></div></section><% }) %>
+<h3>Checkliste</h3><ul><% (p.checkliste||[]).forEach(x=>{ %><li><%= x %></li><% }) %></ul></section><%- include('../partials/footer') %>

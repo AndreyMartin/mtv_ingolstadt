@@ -1,0 +1,39 @@
+<%- include('partials/header') %>
+<section class="container narrow"><h1 class="page-title">Übungsdatenbank</h1>
+<form class="filter" method="get">
+<div class="filter-row">
+<label>Spielprinzipien</label><select name="principle">
+<option value="all" <%= pid==='all'?'selected':'' %>>Alle</option>
+<% principles.forEach(p=>{ %><option value="<%= p.id %>" <%= String(pid)===String(p.id)?'selected':'' %>>#<%= p.id %> <%= p.title %></option><% }) %>
+</select>
+<button class="btn btn-primary" type="submit">Suchen</button>
+</div>
+<div class="filter-row">
+<label>Altersklassen</label><select name="age">
+<option value="all" <%= age==='all'?'selected':'' %>>Alle</option>
+<% ;['F','E','D','C','B','A'].forEach(a=>{ %><option value="<%= a %>" <%= age===a?'selected':'' %>><%= a %>-Jugend</option><% }) %>
+</select>
+</div>
+</form>
+<div class="example-text">
+<strong>Beispiel:</strong> „Zeige mir Spielformen für E-Jugend zu Prinzip 4" 
+<span class="arrow">→</span> wähle <span class="highlight">Prinzip-4</span> & <span class="highlight">E-Jugend</span>
+</div>
+<div class="sf-list"><% if(results.length===0){ %><p>Keine Ergebnisse (Filter anpassen).</p><% } %>
+<% results.forEach((r, index)=>{ %><article class="sf-card">
+<div class="sf-media"><div class="media ph"></div></div>
+<div class="sf-body"><div class="muted">#<%= r.principleId %> · <%= r.principleTitle %> · <%= r.age %>-Jugend</div>
+<h5><%= index + 1 %>. <%= r.titel %></h5>
+<p><strong>Organisation:</strong> <%= r.organisation %></p>
+<p><strong>Ablauf:</strong> <%= r.ablauf %></p>
+<p><strong>Regeln:</strong></p>
+<ul><% (r.regeln||[]).forEach(regel=>{ %><li><%= regel.replace(/•/g, '') %></li><% }) %></ul>
+<p><strong>Wertung:</strong></p>
+<ul><% (r.wertung||[]).forEach(wertung=>{ %><li><%= wertung.replace(/•/g, '') %></li><% }) %></ul>
+<p><strong>Coachingpunkte:</strong></p>
+<ul><% (r.coachingpunkte||[]).forEach(coachingpunkt=>{ %><li><%= coachingpunkt.replace(/•/g, '') %></li><% }) %></ul>
+<p><strong>Varianten:</strong></p>
+<ul><% (r.varianten||[]).forEach(variante=>{ %><li><%= variante.replace(/•/g, '') %></li><% }) %></ul>
+<% if(r.aktion_ende) { %><p><strong>Aktion zu Ende:</strong> <%= r.aktion_ende %></p><% } %>
+<% if(r.wechsel) { %><p><strong>Wechsel:</strong> <%= r.wechsel %></p><% } %></div>
+</article><% }) %></div></section><%- include('partials/footer') %>

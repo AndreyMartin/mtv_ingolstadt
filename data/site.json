@@ -1,0 +1,43 @@
+{
+  "brand": {
+    "name": "MTV 1881 Coaching",
+    "primary": "#5B2AA8",
+    "dark": "#140A2A",
+    "light": "#ffffff",
+    "muted": "#8e82b6"
+  },
+  "nav": [
+    {
+      "title": "Start",
+      "href": "/"
+    },
+    {
+      "title": "Was sind Spielprinzipien?",
+      "href": "/was-sind-spielprinzipien"
+    },
+    {
+      "title": "Explorer",
+      "href": "/explorer"
+    },
+    {
+      "title": "\u00dcbungsdatenbank",
+      "href": "/drills"
+    },
+    {
+      "title": "Downloads",
+      "href": "/downloads"
+    },
+    {
+      "title": "Trainingszeiten",
+      "href": "/trainingszeiten"
+    },
+    {
+      "title": "Trainerbereich",
+      "href": "/trainerbereich"
+    },
+    {
+      "title": "Kontakt",
+      "href": "/kontakt"
+    }
+  ]
+}

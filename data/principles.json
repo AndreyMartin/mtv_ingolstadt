@@ -1,0 +1,1787 @@
+[
+  {
+    "id": 1,
+    "title": "Im größtmöglichen Raum oder in Schnittstellen auf Lücke anbieten",
+    "phase": "ballbesitz_geordnet",
+    "explanation_short": "Freilaufen in freie Räume/Schnittstellen, um Passwege und Tempo zu öffnen.",
+    "kurzerklärung": "Spieler ohne Ball positionieren sich so, dass sie den größtmöglichen Platz nutzen oder eine Schnittstelle (Lücke zwischen zwei Gegenspielern) besetzen. Dadurch öffnen sie Passwege, entlasten den Ballführenden und erhöhen das Spieltempo durch bessere Anschlussaktionen.",
+    "leitbilder": [
+      "Erst Laufweg, dann Passweg (Timing & Blickkontakt).",
+      "Breite & Tiefe geben – gegnernahe Räume verlassen, freie Räume besetzen.",
+      "Offene Körperstellung und erster Kontakt in Spielrichtung.",
+      "Partner binden: Einer kommt kurz, einer startet in die Lücke (gegengleiche Laufwege)."
+    ],
+    "ages": [
+      "F",
+      "E",
+      "D",
+      "C",
+      "B",
+      "A"
+    ],
+    "ages_detail": {
+      "F": {
+        "coaching_schwerpunkte": [
+          "Räume spielerisch entdecken: „Geh dorthin, wo niemand ist.",
+          "Ball an- und mitnehmen in die freie Richtung (1. Kontakt).",
+          "Einfacher Blickkontakt vor dem Pass: Handzeichen/Zuruf.",
+          "Viele Wiederholungen in kleinen Spielformen 3v3/4v4."
+        ],
+        "vorteile": [
+          "Schnelles Erfolgserlebnis: Kinder finden Platz und bekommen den Ball.",
+          "Fördert Mut zum Freilaufen und Dribbeln in freie Räume."
+        ],
+        "nachteile": [
+          "Überforderung bei zu vielen Regeln/Begriffen (Schnittstelle).",
+          "Ballnähe-Sog: alle rennen zum Ball; Räume bleiben unbesetzt."
+        ],
+        "coachingfragen": [
+          "Wo ist Platz?",
+          "Kannst du dich so stellen, dass du den Pass siehst?",
+          "Wohin nimmst du den Ball beim ersten Kontakt mit?"
+        ],
+        "spielformen": [
+          {
+            "titel": "Freie Inseln",
+            "organisation": "20x25m, 3v3 + 3 Inseln (3x3m).",
+            "ablauf": "Ballbesitzteam erzielt einen Punkt, wenn ein Pass in einer Insel kontrolliert angenommen wird.",
+            "regeln": [
+              "Nur 1 Spieler je Insel.", "Nach Annahme rausdribbeln." 
+            ],
+            "wertung": [
+              "1 Punkt Inselannahme", "+1 Zusatzpunkt für Anschlussdribbling >5m"
+            ],
+            "coachingpunkte": [
+              "In freie Insel bewegen.", "Offen stehen, erster Kontakt vorwärts."
+            ],
+            "varianten": [
+              "Kontaktlimit 2→1", "Punkt nur, wenn Pass diagonal durch eine Lücke kommt."
+            ],
+            "aktion_ende": "Aktion endet bei erfolgreichem Inselpass, Tor oder Ausball.",
+            "wechsel": "Nach 3 Minuten Angreifer ↔ Verteidiger wechseln. Nach jeder Aktion neuer Ball vom Trainer.",
+            "media": ""
+          },
+          {
+            "titel": "Türen-Pass",
+            "organisation": "Feld 20x20m, 3v3. 4–6 \"Türen\" (2 Hütchen, 2m Abstand).",
+            "ablauf": "Punkt, wenn ein Pass durch eine Tür zum Mitspieler gespielt wird.",
+            "regeln": [
+              "• Nur flache Pässe durch die Tür.",
+              "• Empfänger kontrolliert den Ball."
+            ],
+            "wertung": [
+              "• 1 Punkt je Türpass",
+              "• Bonus: Türpass in Spielrichtung"
+            ],
+            "coachingpunkte": [
+              "• Vor dem Pass: Freilaufen zu einer Tür.",
+              "• Ballführenden anschauen, Timing abpassen."
+            ],
+            "varianten": [
+              "• \"Doppeltür\" – zwei Türen nacheinander.",
+              "• Kontaktbegrenzung beim Passgeber."
+            ],
+            "aktion_ende": "Aktion endet bei erfolgreichem Türpass, Tor oder Ausball.",
+            "wechsel": "Nach 2 Minuten Angreifer ↔ Verteidiger wechseln. Nach jedem Tor Ballbesitz wechseln.",
+            "media": ""
+          },
+          {
+            "titel": "Breit & Tief",
+            "organisation": "4v4 auf 2 Minitore, Feld 25x30m.",
+            "ablauf": "Angreifer erhalten Zusatzpunkt, wenn ein Spieler den Ball an der Außenlinie annimmt.",
+            "regeln": [
+              "• Tore zählen normal.",
+              "• Ball aus: Eindribbeln statt Einwurf."
+            ],
+            "wertung": [
+              "• +1 bei Annahme in Außen-Zone"
+            ],
+            "coachingpunkte": [
+              "• Breite halten, in freie Zone ausweichen.",
+              "• Erster Blick nach vorne."
+            ],
+            "varianten": [
+              "• Zwei Zonen je Flügel markieren (3x10m).",
+              "• Treffer zählen doppelt nach Annahme in Außen-Zone."
+            ],
+            "aktion_ende": "Aktion endet bei Tor, Ausball oder Punktwertung.",
+            "wechsel": "Nach 3 Minuten Angreifer ↔ Verteidiger wechseln. Nach jedem Tor Ballbesitz wechseln.",
+            "media": ""
+          },
+          {
+            "titel": "Joker im Raum",
+            "organisation": "3v3 + 1 Zentraljoker (neutral), Feld 18x22m.",
+            "ablauf": "Joker spielt mit Ballbesitz; er darf nur in der Mittelzone agieren.",
+            "regeln": [
+              "• Joker max. 2 Kontakte.",
+              "• Wechsel Joker alle 2 Min."
+            ],
+            "wertung": [
+              "• Punkt, wenn Joker-Ballannahme zwischen den Linien erfolgt."
+            ],
+            "coachingpunkte": [
+              "• Joker zeigt sich in der Lücke.",
+              "• Spieler laufen sich seitlich frei, um Winkel zu öffnen."
+            ],
+            "varianten": [
+              "• Zwei Joker außen an den Linien.",
+              "• Joker nur 1 Kontakt – schnell spielen."
+            ],
+            "aktion_ende": "Aktion endet bei erfolgreichem Joker-Anspiel, Tor oder Ausball.",
+            "wechsel": "Nach 2 Minuten Joker wechseln. Nach jedem Tor Ballbesitz wechseln.",
+            "media": ""
+          },
+          {
+            "titel": "Linien-Anspiel",
+            "organisation": "4v4, Punkte fürs Andribbeln/Anspielen über die Endlinie.",
+            "ablauf": "Team punktet, wenn ein Spieler in freiem Raum hinter dem Gegner die Linie überdribbelt.",
+            "regeln": [
+              "• Max. 3 Sekunden Ball festhalten.",
+              "• Keine Grätschen."
+            ],
+            "wertung": [
+              "• 1 Punkt je Überdribbeln/Anspiel"
+            ],
+            "coachingpunkte": [
+              "• In Tiefe starten, wenn Mitspieler Blick hebt.",
+              "• Erster Kontakt in den Raum."
+            ],
+            "varianten": [
+              "• Nur Pass über Linie zählt.",
+              "• Zonen hinter Linie als \"Freiraum\" markieren."
+            ],
+            "aktion_ende": "Aktion endet bei erfolgreichem Linienüberspiel, Tor oder Ausball.",
+            "wechsel": "Nach 3 Minuten Angreifer ↔ Verteidiger wechseln. Nach jedem Tor Ballbesitz wechseln.",
+            "media": ""
+          }
+        ]
+      },
+      "E": {
+        "coaching_schwerpunkte": [
+          "Lücken zwischen zwei Gegenspielern bewusst suchen.",
+          "Vororientierung (Schulterblick) vor dem Freilaufen.",
+          "Passschärfe & erster Kontakt in Spielrichtung.",
+          "Einfaches Prinzip: Einer kurz, einer lang."
+        ],
+        "vorteile": [
+          "Mehr Passverbindungen, weniger Ballverluste unter Druck.",
+          "Kinder beginnen, Schnittstellen zu \"sehen\"."
+        ],
+        "nachteile": [
+          "Zu frühe Starts (Abseits im Ligaspiel).",
+          "Spieler verstecken sich hinter Gegnern → Sichtlinie fehlt."
+        ],
+        "coachingfragen": [
+          "Welche Lücke kannst du nutzen?",
+          "Kannst du dich so zeigen, dass dein Mitspieler dich sieht?",
+          "Wohin geht dein erster Kontakt?"
+        ],
+        "spielformen": [
+          {
+            "titel": "Schnittstellen-Countdown",
+            "organisation": "4v4 + 2 Außenspieler, Feld 25x30m.",
+            "ablauf": "Punkt nur, wenn vor dem Torabschluss ein Pass durch eine gegnerische Lücke gespielt wurde.",
+            "regeln": [
+              "Außenspieler max. 2 Kontakte.",
+              "Torabschluss innerhalb von 5 Sek. nach Schnittstellenpass."
+            ],
+            "wertung": [
+              "+1 pro gültigem Schnittstellenpass",
+              "+1 für anschließendes Tor"
+            ],
+            "coachingpunkte": [
+              "Breite nutzen, Lücke ansteuern.",
+              "Passschärfe und Timing."
+            ],
+            "varianten": [
+              "Außenspieler 1 Kontakt.",
+              "Nur diagonale Schnittstellenpässe zählen."
+            ],
+            "aktion_ende": "Aktion endet bei Tor, Ausball oder Punktwertung.",
+            "wechsel": "Nach 3 Minuten Angriff ↔ Verteidigung wechseln.",
+            "media": ""
+          },
+          {
+            "titel": "Zonen-Positionsspiel 3+1 gegen 3+1",
+            "organisation": "Vier Quadrate (je 10x10m). 3 Feldspieler + 1 Zielspieler hinten.",
+            "ablauf": "Team hält Ball und spielt zielgerichtet in die nächste Zone auf einen freien Mitspieler.",
+            "regeln": [
+              "Max. 3 Kontakte in Ballbesitzzone.",
+              "Zielspieler 1 Kontakt zurück."
+            ],
+            "wertung": [
+              "1 Punkt je Zonenfortschritt"
+            ],
+            "coachingpunkte": [
+              "In freie Quadrate einlaufen.",
+              "Körper offen zur Spielfortsetzung."
+            ],
+            "varianten": [
+              "Zielspieler vorne (Tiefe betonen).",
+              "Kontaktbegrenzung variieren."
+            ],
+            "aktion_ende": "Aktion endet bei Tor, Ausball oder Punktwertung.",
+            "wechsel": "Nach 4 Minuten Rollen wechseln.",
+            "media": ""
+          },
+          {
+            "titel": "Dreiecksläufe kurz–lang",
+            "organisation": "3v3 + 1 Joker, Markierung eines \"kurz\"- und \"lang\"-Tores.",
+            "ablauf": "Angriffe beginnen mit einem kurzen Anbieten, dann startet ein anderer in die Tiefe.",
+            "regeln": [
+              "Tor zählt nur, wenn zuvor kurz–lang gespielt wurde.",
+              "Joker 1–2 Kontakte."
+            ],
+            "wertung": [
+              "+1 für kurz–lang Sequenz",
+              "+1 für Tor"
+            ],
+            "coachingpunkte": [
+              "Einer kommt, einer geht.",
+              "Pass in den Lauf, erster Kontakt vorwärts."
+            ],
+            "varianten": [
+              "Zwei Joker außen.",
+              "Pflicht: ein diagonaler Pass vor dem Abschluss."
+            ],
+            "aktion_ende": "Aktion endet bei Tor, Ausball oder Punktwertung.",
+            "wechsel": "Nach 3 Minuten Rollen wechseln.",
+            "media": ""
+          },
+          {
+            "titel": "Türenlauf mit Trigger",
+            "organisation": "20x25m, 4v4, 6 Türen (2m).",
+            "ablauf": "Startsignal = Kopf hoch des Ballführenden: dann startet ein Spieler in Tür-Lücke.",
+            "regeln": [
+              "Pass muss durch Tür zum Mitspieler.",
+              "Empfänger mindestens 2m hinter der Tür."
+            ],
+            "wertung": [
+              "1 Punkt je erfolgreichem Türpass"
+            ],
+            "coachingpunkte": [
+              "Timing auf Trigger achten.",
+              "Vororientierung, freie Tür wählen."
+            ],
+            "varianten": [
+              "Zusatzverteidiger in Tür.",
+              "Kontaktlimit 2→1."
+            ],
+            "aktion_ende": "Aktion endet bei Tor, Ausball oder Punktwertung.",
+            "wechsel": "Nach 2 Minuten Rollen wechseln.",
+            "media": ""
+          },
+          {
+            "titel": "Breite bindet – Mitte frei",
+            "organisation": "4v4 auf 2 Minitore, Flügelzonen 3x20m markiert.",
+            "ablauf": "Tor zählt doppelt, wenn vor dem Abschluss eine Annahme in Flügelzone erfolgte und danach in Mitte verlagert wurde.",
+            "regeln": [
+              "Annahme muss kontrolliert sein.",
+              "Verlagerung max. 3 Pässe."
+            ],
+            "wertung": [
+              "+1 für Flügelannahme",
+              "+1 für Tor nach Verlagerung"
+            ],
+            "coachingpunkte": [
+              "Ballfern breit bleiben.",
+              "Mitte nachrücken und Lücke besetzen."
+            ],
+            "varianten": [
+              "Zonenbreite variieren.",
+              "Nur ein Kontakt in der Flügelzone."
+            ],
+            "aktion_ende": "Aktion endet bei Tor, Ausball oder Punktwertung.",
+            "wechsel": "Nach 3 Minuten Rollen wechseln.",
+            "media": ""
+          }
+        ]
+      },
+      "D": {
+        "coaching_schwerpunkte": [
+          "Zwischen den Linien anbieten (6/8/10-Räume).",
+          "Erkennen: Diagonalpass vor Vertikalpass vor Querpass (wenn möglich).",
+          "Pass nachgehen, nachrücken."
+        ],
+        "vorteile": [
+          "Sauberer Spielaufbau, mehr Lösungen unter Druck.",
+          "Bessere Staffelung in Breite und Tiefe."
+        ],
+        "nachteile": [
+          "Abseits-Fehlstarts bei Tiefenläufen.",
+          "Zu frühe Ballforderung mit Rücken zum Spiel."
+        ],
+        "coachingfragen": [
+          "Wo ist die Schnittstelle zwischen Sturm und Mittelfeld?",
+          "Kannst du dich so öffnen, dass du in Spielrichtung mitnehmen kannst?",
+          "Wer rückt nach dem Pass nach?"
+        ],
+        "spielformen": [
+          {
+            "titel": "3v3+3 Positionsspiel (Zentraljoker)",
+            "organisation": "Feld 25x20m, 3v3 im Feld, 2 Außenspieler + 1 Zentraljoker.",
+            "ablauf": "Zentraljoker nur zwischen den Linien, max. 2 Kontakte.",
+            "regeln": [
+              "Punkt, wenn Joker flach zwischen Linien angespielt wird.",
+              "5 Sekunden Abschlussfenster nach Joker-Annahme."
+            ],
+            "wertung": [
+              "+1 Joker-Anspiel zwischen Linien",
+              "+1 für anschließenden Durchbruch"
+            ],
+            "coachingpunkte": [
+              "Joker: ständig Lücken scannen.",
+              "Feldspieler: Winkel öffnen, Gegengleiche Laufwege."
+            ],
+            "varianten": [
+              "Zwei Zentraljoker.",
+              "Außen nur 1 Kontakt."
+            ],
+            "aktion_ende": "Aktion endet bei Tor, Ausball oder Punktwertung.",
+            "wechsel": "Nach 3 Minuten Angreifer ↔ Verteidiger wechseln.",
+            "media": ""
+          },
+          {
+            "titel": "Rauten-Aufbau 4v2→4v4",
+            "organisation": "Aufbauzone (IV–AV–6), Pressing 2 Verteidiger; nach 5 Pässen freies 4v4 auf Minitore.",
+            "ablauf": "Ziel: 6er in Schnittstelle finden, dann Umschalten ins freie Spiel.",
+            "regeln": [
+              "Zählpass nur, wenn 6er offen annimmt.",
+              "Pressingspieler aktiv coachen."
+            ],
+            "wertung": [
+              "+1 für Anspiel auf 6er im Raum",
+              "+1 Tor im Anschluss"
+            ],
+            "coachingpunkte": [
+              "6er versetzt anbieten.",
+              "Diagonalpass suchen, erst dann vertikal."
+            ],
+            "varianten": [
+              "Pressing 3 Spieler.",
+              "Kontaktlimit im Aufbau."
+            ],
+            "aktion_ende": "Aktion endet bei Tor, Ausball oder Punktwertung.",
+            "wechsel": "Nach 4 Minuten Rollen wechseln.",
+            "media": ""
+          },
+          {
+            "titel": "Flügel lockt – Halbraum sticht",
+            "organisation": "5v5, Flügelzonen 3x20m, Halbraumtore (Kegelgassen) neben Tor.",
+            "ablauf": "Angriff zählt doppelt, wenn Passfolge Flügelannahme → Halbraum-Schnittstelle → Tor.",
+            "regeln": [
+              "Halbraumtor = Dribbel durch Kegelgasse.",
+              "Kein direktes Tor von Flügel."
+            ],
+            "wertung": [
+              "+2 bei Sequenz-Flügel→Halbraum→Tor"
+            ],
+            "coachingpunkte": [
+              "Flügel bindet Gegner.",
+              "Achter stößt in Halbraumlücke."
+            ],
+            "varianten": [
+              "Halbraumgasse enger/weiter.",
+              "Flügel nur 1 Kontakt."
+            ],
+            "aktion_ende": "Aktion endet bei Tor, Ausball oder Punktwertung.",
+            "wechsel": "Nach 3 Minuten Rollen wechseln.",
+            "media": ""
+          },
+          {
+            "titel": "Kurz-Klatsch-Tief",
+            "organisation": "3er-Gruppen, 20x15m. Gegnerischer Schattenspieler übt Druck.",
+            "ablauf": "Ein Spieler kommt kurz, klatscht prallen, dritter startet in die Tiefe.",
+            "regeln": [
+              "Tor/Minitor nur nach Sequenz.",
+              "Wechsel nach 3 Versuchen."
+            ],
+            "wertung": [
+              "Punkt je erfolgreicher Sequenz mit Abschluss"
+            ],
+            "coachingpunkte": [
+              "Timing der Tiefenläufe.",
+              "Erster Kontakt zielgerichtet."
+            ],
+            "varianten": [
+              "Live-Verteidiger voll.",
+              "Kontaktlimit 2→1 für Wandspieler."
+            ],
+            "aktion_ende": "Aktion endet bei Tor, Ausball oder Punktwertung.",
+            "wechsel": "Nach 2 Minuten Rollen wechseln.",
+            "media": ""
+          },
+          {
+            "titel": "Linienüberspiel & Nachrücken",
+            "organisation": "4v4 mit Endzonen (3m).",
+            "ablauf": "Punkt, wenn ein Spieler in Endzone angespielt wird UND ein Mitspieler nachrückt und Rückpass verwertet.",
+            "regeln": [
+              "Empfänger darf Endzone nicht vor Pass betreten.",
+              "Nachrücker innerhalb 3 Sek."
+            ],
+            "wertung": [
+              "+1 für Anspiel Endzone",
+              "+1 für Anschlussaktion"
+            ],
+            "coachingpunkte": [
+              "Pass nachgehen.",
+              "Absprache: Wer startet, wer sichert?"
+            ],
+            "varianten": [
+              "Endzone schmal/breit.",
+              "2 Punkte nur bei direktem Torabschluss."
+            ],
+            "aktion_ende": "Aktion endet bei Tor, Ausball oder Punktwertung.",
+            "wechsel": "Nach 3 Minuten Rollen wechseln.",
+            "media": ""
+          }
+        ]
+      },
+      "C": {
+        "coaching_schwerpunkte": [
+          "Gegner binden, Partner freispielen (Anlocken).",
+          "Gegengleiche Laufwege herstellen (kurz/lang, innen/außen).",
+          "Vorwärtstempo durch offene Stellung und 1. Kontakt."
+        ],
+        "vorteile": [
+          "Strukturierteres Positionsspiel und klare Durchbrüche.",
+          "Mehr Dynamik durch abgestimmte Läufe."
+        ],
+        "nachteile": [
+          "Überladung einer Seite ohne Sicherung.",
+          "Übertempo → technische Fehler."
+        ],
+        "coachingfragen": [
+          "Wen bindest du mit deinem Lauf – für wen öffnest du Raum?",
+          "Ist Diagonalpass möglich, bevor du quer spielst?",
+          "Wer sichert ab, wenn zwei starten?"
+        ],
+        "spielformen": [
+          {
+            "titel": "Überladen & Verlassen",
+            "organisation": "6v6 + 2 Joker, Halbfeld. Links Überladung, dann Verlassen auf ballfern.",
+            "ablauf": "Punkt nur, wenn nach Überladung ein Pass durch die zentrale Schnittstelle auf ballfern erfolgt.",
+            "regeln": [
+              "Joker max. 2 Kontakte.",
+              "Abschluss in 8 Sek."
+            ],
+            "wertung": [
+              "+1 Verlagerung durch Mitte",
+              "+1 Tor"
+            ],
+            "coachingpunkte": [
+              "Anlocken, dann Tempo ins Verlassen.",
+              "Halbraumlücke attackieren."
+            ],
+            "varianten": [
+              "Joker 1 Kontakt.",
+              "Pressing mit 1–2 Manndeckern."
+            ],
+            "aktion_ende": "Aktion endet bei Tor, Ausball oder Punktwertung.",
+            "wechsel": "Nach 4 Minuten Rollen wechseln.",
+            "media": ""
+          },
+          {
+            "titel": "Innen zieht – Außen sticht",
+            "organisation": "5v5, Markierung: Innen- und Außenkorridor.",
+            "ablauf": "Zehner lockt innen, Flügel startet diagonal außen in Schnittstelle.",
+            "regeln": [
+              "Tor zählt nur nach diagonalem Steilpass.",
+              "Außen erster Kontakt Richtung Tor."
+            ],
+            "wertung": [
+              "+1 je Steilpass diagonal",
+              "+1 für Abschluss"
+            ],
+            "coachingpunkte": [
+              "Kurzer Andribbel zieht IV.",
+              "Timing Außen auf Blick des Zehners."
+            ],
+            "varianten": [
+              "Außen nur 1 Kontakt zum Abschluss.",
+              "IV als freier Verteidiger."
+            ],
+            "aktion_ende": "Aktion endet bei Tor, Ausball oder Punktwertung.",
+            "wechsel": "Nach 3 Minuten Rollen wechseln.",
+            "media": ""
+          },
+          {
+            "titel": "Doppel-Zehn Halbraum",
+            "organisation": "6v6, zwei Halbraumgassen 3m neben der Mitte.",
+            "ablauf": "Punkt, wenn vor Torabschluss ein Ball in Halbraumgasse angenommen wird.",
+            "regeln": [
+              "Annahme muss vorwärts offen sein.",
+              "Abschluss max. 5 Sek."
+            ],
+            "wertung": [
+              "+1 Halbraumannahme",
+              "+1 Tor"
+            ],
+            "coachingpunkte": [
+              "Zehner versetzt zeigen.",
+              "Innenverteidiger binden, Gasse öffnen."
+            ],
+            "varianten": [
+              "Gassen enger/weiter.",
+              "1 Kontakt in Gasse."
+            ],
+            "aktion_ende": "Aktion endet bei Tor, Ausball oder Punktwertung.",
+            "wechsel": "Nach 3 Minuten Rollen wechseln.",
+            "media": ""
+          },
+          {
+            "titel": "Durchbruch nach Klatsch",
+            "organisation": "4v4+2 Neutrale an den Seiten, 25x30m.",
+            "ablauf": "Wandspiel außen, Klatsch auf Sechser, Steil in Schnittstelle.",
+            "regeln": [
+              "Sequenz Pflicht für Torwertung.",
+              "Neutrale 1 Kontakt."
+            ],
+            "wertung": [
+              "+1 Sequenz",
+              "+1 Tor"
+            ],
+            "coachingpunkte": [
+              "Winkel schaffen: einer kurz, einer tief.",
+              "Erster Blick vorwärts nach Klatsch."
+            ],
+            "varianten": [
+              "Neutrale mittig statt außen.",
+              "Kontaktlimit Feldspieler 2."
+            ],
+            "aktion_ende": "Aktion endet bei Tor, Ausball oder Punktwertung.",
+            "wechsel": "Nach 3 Minuten Rollen wechseln.",
+            "media": ""
+          },
+          {
+            "titel": "Pressing locken – Raum nutzen",
+            "organisation": "6v6 im Drittel, Start beim Torwart.",
+            "ablauf": "Gegner presst hoch; Ziel: Lücke neben IV finden (Chip/Flach diagonal).",
+            "regeln": [
+              "Torwart max. 6 Sek.",
+              "Abseits aktiv."
+            ],
+            "wertung": [
+              "+1 für diagonales Überspielen in Schnittstelle"
+            ],
+            "coachingpunkte": [
+              "Gegner anlocken, Raum hinter Linie nutzen.",
+              "Erst Laufweg öffnen, dann Passweg."
+            ],
+            "varianten": [
+              "Pressingintensität variieren.",
+              "Zweite Bälle als Zusatzaufgabe."
+            ],
+            "aktion_ende": "Aktion endet bei Tor, Ausball oder Punktwertung.",
+            "wechsel": "Nach 4 Minuten Rollen wechseln.",
+            "media": ""
+          }
+        ]
+      },
+      "B": {
+        "coaching_schwerpunkte": [
+          "Raum- und Gegnerorientierung kombinieren (Scanning, Trigger).",
+          "Vertikalität dosieren: Diagonal vor Vertikal vor Quer – abhängig von Pressinglinie.",
+          "Nachrücken der Kette nach Überspielen."
+        ],
+        "vorteile": [
+          "Hohe Variabilität gegen unterschiedliche Pressingarten.",
+          "Saubere Anschlussaktionen im Tempo."
+        ],
+        "nachteile": [
+          "Überambitionierte Tiefenpässe → Ballverluste.",
+          "Abstände beim Nachrücken zu groß."
+        ],
+        "coachingfragen": [
+          "Welche Pressinglinie ist aktiv – wo ist die Lücke?",
+          "Wer rückt nach dem Überspielen nach?",
+          "Ist der Diagonalpass wirklich frei?"
+        ],
+        "spielformen": [
+          {
+            "titel": "Aufbau gegen 3er-Pressing",
+            "organisation": "7v7 im Halbfeld, Gegner formiert 3er-Front.",
+            "ablauf": "Ziel: Diagonal in Halbraum hinter erster Linie, anschließend nachrücken.",
+            "regeln": [
+              "Punkt nur bei diagonaler Überspielung.",
+              "Nachrückkriterium: mind. 2 Spieler über Ballhöhe."
+            ],
+            "wertung": [
+              "+1 Diagonalüberspielen",
+              "+1 für Anschlussaktion in 6 Sek."
+            ],
+            "coachingpunkte": [
+              "6/8 versetzt anbieten.",
+              "Innenverteidiger andribbeln, Gegner binden."
+            ],
+            "varianten": [
+              "Gegner 4er-Pressing.",
+              "Kontaktlimit im Aufbau 2."
+            ],
+            "aktion_ende": "Aktion endet bei Tor, Ausball oder Punktwertung.",
+            "wechsel": "Nach 4 Minuten Rollen wechseln.",
+            "media": ""
+          },
+          {
+            "titel": "Drittmann-Freilauf",
+            "organisation": "5v5+2 Joker, 30x25m.",
+            "ablauf": "Tor zählt nur, wenn drittmannlauf in Schnittstelle vorausging.",
+            "regeln": [
+              "Joker 1 Kontakt.",
+              "Abseits aktiv."
+            ],
+            "wertung": [
+              "+1 für drittmann Sequenz",
+              "+1 Tor"
+            ],
+            "coachingpunkte": [
+              "Vororientierung, Start auf Blick des Passgebers.",
+              "Winkel der drei Spieler abstimmen."
+            ],
+            "varianten": [
+              "Nur halbrechts gültig, dann halblinks.",
+              "Zeitlimit für Abschluss."
+            ],
+            "aktion_ende": "Aktion endet bei Tor, Ausball oder Punktwertung.",
+            "wechsel": "Nach 3 Minuten Rollen wechseln.",
+            "media": ""
+          },
+          {
+            "titel": "Gegengleiche Läufe Stürmer/10",
+            "organisation": "6v6, zwei Stürmer + 10er.",
+            "ablauf": "Einer kommt kurz, der andere startet tief; 10er füllt Gegenbewegung.",
+            "regeln": [
+              "Torwertung nur nach gegengleicher Sequenz.",
+              "Offside aktiv."
+            ],
+            "wertung": [
+              "+1 Sequenz",
+              "+1 Tor"
+            ],
+            "coachingpunkte": [
+              "Absprachen, Startzeitpunkt.",
+              "Erster Kontakt weg vom Druck."
+            ],
+            "varianten": [
+              "Nur ein Stürmer – Flügel übernimmt Tiefenlauf.",
+              "Direktspiel-Boni."
+            ],
+            "aktion_ende": "Aktion endet bei Tor, Ausball oder Punktwertung.",
+            "wechsel": "Nach 3 Minuten Rollen wechseln.",
+            "media": ""
+          },
+          {
+            "titel": "Lockpass – Steil hinter Außenverteidiger",
+            "organisation": "Flügelspiel 5v5 auf halber Breite.",
+            "ablauf": "Außen bindet, Pass zurück (Lockpass), 8/10 startet diagonal in Lücke hinter AV.",
+            "regeln": [
+              "Abschluss innerhalb 7 Sek.",
+              "Chip/Flach erlaubt."
+            ],
+            "wertung": [
+              "+1 für Pass in Lücke",
+              "+1 Tor"
+            ],
+            "coachingpunkte": [
+              "Locken statt überhastet passen.",
+              "Timing diagonal auf Rücken des AV."
+            ],
+            "varianten": [
+              "AV doppelt – schwerer Einstieg.",
+              "Kontaktlimit Außen 1."
+            ],
+            "aktion_ende": "Aktion endet bei Tor, Ausball oder Punktwertung.",
+            "wechsel": "Nach 3 Minuten Rollen wechseln.",
+            "media": ""
+          },
+          {
+            "titel": "Nachrücken über Ball",
+            "organisation": "7v7, Endzone 5m hinter Abwehr.",
+            "ablauf": "Punkt, wenn nach Tiefenpass mind. zwei Spieler über Ballhöhe in 5 Sek. nachrücken.",
+            "regeln": [
+              "Ohne Nachrücken kein Punkt, auch bei Tor.",
+              "Abseits aktiv."
+            ],
+            "wertung": [
+              "+1 Nachrückpunkt",
+              "+1 Tor"
+            ],
+            "coachingpunkte": [
+              "Sicherung & Staffelung beim Nachrücken.",
+              "Ballfern rechtzeitig mitgehen."
+            ],
+            "varianten": [
+              "3 Spieler über Ballhöhe für 2 Punkte.",
+              "Zeitfenster 4–6 Sek. variieren."
+            ],
+            "aktion_ende": "Aktion endet bei Tor, Ausball oder Punktwertung.",
+            "wechsel": "Nach 4 Minuten Rollen wechseln.",
+            "media": ""
+          }
+        ]
+      },
+      "A": {
+        "coaching_schwerpunkte": [
+          "Scanning/Triggerlesen (Deckungsschatten, Gegnerschritt, Kopfbewegung des Passgebers).",
+          "Temporesistenz: erster Kontakt vorwärts unter Gegnerdruck.",
+          "Raum- & Gegnerbindung bewusst als Mittel, nicht Selbstzweck."
+        ],
+        "vorteile": [
+          "Höchste Spielschnelligkeit und Variabilität.",
+          "Qualitativ starke Anschlussaktionen und Durchbrüche."
+        ],
+        "nachteile": [
+          "Fehlentscheidungen bei hohem Risiko/Tempo.",
+          "Abstände im Team bei Positionswechseln."
+        ],
+        "coachingfragen": [
+          "Welcher Trigger öffnet die Schnittstelle?",
+          "Ist die Anschlussaktion vorbereitet (wer rückt, wer sichert)?",
+          "Kannst du tempoarm anlocken, um tempohoch zu stechen?"
+        ],
+        "spielformen": [
+          {
+            "titel": "Pressing brechen – Diagonal hinter die Sechs",
+            "organisation": "8v8 im Halbfeld, Gegner 4-1-4-1.",
+            "ablauf": "Ziel: Diagonalpass hinter die gegnerische 6 auf einrückenden Flügel/10.",
+            "regeln": [
+              "Tor zählt doppelt nach solchem Zuspiel.",
+              "Nachrückkriterium: mind. 3 Spieler über Ballhöhe."
+            ],
+            "wertung": [
+              "+2 Tor nach Diagonalpass hinter 6",
+              "+1 für Anschlussaktion"
+            ],
+            "coachingpunkte": [
+              "6/8 Überdeckung lösen, Passfenster öffnen.",
+              "Non-verbale Signale/Blickkontakt."
+            ],
+            "varianten": [
+              "Gegner in 4-4-2 Raute.",
+              "2 Kontakte max. im Aufbau."
+            ],
+            "aktion_ende": "Aktion endet bei Tor, Ausball oder Punktwertung.",
+            "wechsel": "Nach 5 Minuten Rollen wechseln.",
+            "media": ""
+          },
+          {
+            "titel": "Halbraum-Korridor mit Richtungswechsel",
+            "organisation": "6v6 + 2 Außenspieler, zwei Halbraumkorridore 3m.",
+            "ablauf": "Punkt, wenn Halbraum angenommen und Richtungswechsel in Gegenkorridor erfolgt.",
+            "regeln": [
+              "Außenspieler 1 Kontakt.",
+              "Abschluss ≤6 Sek. nach Wechsel."
+            ],
+            "wertung": [
+              "+1 Halbraumannahme",
+              "+1 für schnellen Wechsel",
+              "+1 Tor"
+            ],
+            "coachingpunkte": [
+              "Korridor mit Starttäuschung öffnen.",
+              "Erster Kontakt vom Druck weg."
+            ],
+            "varianten": [
+              "Korridore enger/weiter.",
+              "Kontaktlimit 1 in Korridor."
+            ],
+            "aktion_ende": "Aktion endet bei Tor, Ausball oder Punktwertung.",
+            "wechsel": "Nach 4 Minuten Rollen wechseln.",
+            "media": ""
+          },
+          {
+            "titel": "Rondo 4+3v3 mit Tiefentrigger",
+            "organisation": "Rondo 7v3 (4 innen, 3 außen), nach 4 Pässen Tiefenstart erlaubt.",
+            "ablauf": "Nach Mindestpasszahl startet ein Innen in Schnittstelle, Pass von außen in Lauf.",
+            "regeln": [
+              "Abseits aktiv.",
+              "Max. 2 Kontakte außen."
+            ],
+            "wertung": [
+              "+1 Sequenz nach Trigger",
+              "+1 Abschluss"
+            ],
+            "coachingpunkte": [
+              "Trigger erkennen (4. Pass / Blick).",
+              "Timing und Passqualität."
+            ],
+            "varianten": [
+              "Mindestpasszahl 3→5.",
+              "Innen 1 Kontakt Pflicht."
+            ],
+            "aktion_ende": "Aktion endet bei Tor, Ausball oder Punktwertung.",
+            "wechsel": "Nach 3 Minuten Rollen wechseln.",
+            "media": ""
+          },
+          {
+            "titel": "Dynamische Dreiecke im letzten Drittel",
+            "organisation": "5v5 + TW, Strafraumzone betont.",
+            "ablauf": "Kurz-Klatsch-Steck mit drehendem dritten Mann in Schnittstelle.",
+            "regeln": [
+              "Gültig nur nach Dreieckssequenz.",
+              "Abschluss in 5 Sek."
+            ],
+            "wertung": [
+              "+1 Sequenz",
+              "+1 Tor"
+            ],
+            "coachingpunkte": [
+              "Winkel, Körperstellung, Passgewichtung.",
+              "Gegner binden vor dem Stecken."
+            ],
+            "varianten": [
+              "1 Kontakt Klatsch.",
+              "Innenverteidiger als freier Abwehrspieler."
+            ],
+            "aktion_ende": "Aktion endet bei Tor, Ausball oder Punktwertung.",
+            "wechsel": "Nach 3 Minuten Rollen wechseln.",
+            "media": ""
+          },
+          {
+            "titel": "Temposicherung nach Durchbruch",
+            "organisation": "8v8, Zonen für Absicherung (6er/IV).",
+            "ablauf": "Nach Tiefenpass müssen Sicherungsspieler in definierte Zonen nachrücken.",
+            "regeln": [
+              "Ohne Sicherungsbesetzung zählt Tor nicht.",
+              "Abseits aktiv."
+            ],
+            "wertung": [
+              "+1 Nachrück-/Sicherungspunkt",
+              "+1 Tor"
+            ],
+            "coachingpunkte": [
+              "Risikomanagement im Tempo.",
+              "Kommunikation wer sichert/wer nachstößt."
+            ],
+            "varianten": [
+              "Zonen enger/weiter.",
+              "Pflicht: Seitenwechsel vor Tiefenpass."
+            ],
+            "aktion_ende": "Aktion endet bei Tor, Ausball oder Punktwertung.",
+            "wechsel": "Nach 5 Minuten Rollen wechseln.",
+            "media": ""
+          }
+        ]
+      }
+    },
+    "checkliste": [
+      "• Sehe ich Ball, Raum, Gegner? (Vororientierung)",
+      "• Bin ich in einem freien Raum/einer Schnittstelle anspielbar?",
+      "• Ist meine Körperstellung offen in Spielrichtung?",
+      "• Haben wir gegengleiche Laufwege (einer kurz, einer lang)?",
+      "• Gehe ich dem Pass nach und rücken wir nach?"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Laufwege links und rechts vom Ballführenden anbieten",
+    "phase": "ballbesitz_geordnet",
+    "explanation_short": "Spieler ohne Ball bieten sich aktiv links und rechts vom Ballführenden an. Dadurch entstehen Passoptionen nach beiden Seiten, das Spiel wird unberechenbarer und der Ballführende wird entlastet.",
+    "kurzerklärung": "Der Ballführende soll niemals isoliert sein. Mitspieler positionieren sich seitlich so, dass sie jederzeit anspielbar sind und das Spielfeld in die Breite gezogen wird. Dies schafft Raum, erleichtert das Kombinationsspiel und öffnet Lücken im Zentrum.",
+    "leitbilder": [
+      "Immer mindestens eine Anspielstation links und rechts schaffen.",
+      "Blickkontakt mit dem Ballführenden aufnehmen.",
+      "Körper offen stellen, um nach Ballannahme in Spielrichtung fortzusetzen.",
+      "Breite nutzen, um Gegner auseinanderzuziehen."
+    ],
+    "ages": [
+      "F",
+      "E",
+      "D",
+      "C",
+      "B",
+      "A"
+    ],
+    "ages_detail": {
+      "F": {
+        "coaching_schwerpunkte": [
+          "Spieler lernen, nicht alle in Ballnähe zu rennen, sondern seitlich Räume zu besetzen.",
+          "Einfach: 'Hilf deinem Freund links oder rechts!'",
+          "Ball annehmen und in freie Richtung dribbeln.",
+          "Spieler durch kleine Spiele motivieren, Seiten zu wechseln."
+        ],
+        "vorteile": [
+          "Einfach verständlich: Kinder merken sofort, dass der Ballführende Unterstützung braucht.",
+          "Fördert Breite im Spiel und einfache Kombinationen."
+        ],
+        "nachteile": [
+          "Kinder kleben am Ballführenden statt seitlich Abstand zu halten.",
+          "Gefahr: alle gehen auf eine Seite."
+        ],
+        "coachingfragen": [
+          "Wer hilft deinem Mitspieler links/rechts?",
+          "Kannst du dich so stellen, dass er dich sieht?",
+          "Wohin kannst du den Ball nach vorne nehmen?"
+        ],
+        "spielformen": [
+          {
+            "titel": "Dreiecks-Pass links/rechts",
+            "organisation": "Feld 25x25 m mit Hütchen markiert. 4v4 + 2 neutrale Außenspieler an den Seitenlinien. Angreifer starten mit Ball zentral. Gegner verteilen sich 4v4 im Feld.",
+            "ablauf": "Angreifer: mindestens ein Pass nach links oder rechts zum Außenspieler, bevor Torabschluss möglich ist. Gegner: Ball erobern und schnell in 2 Minitore auf gegenüberliegender Grundlinie kontern.",
+            "regeln": [
+              "Außenspieler max. 2 Kontakte.",
+              "Nur flache Zuspiele erlaubt."
+            ],
+            "wertung": [
+              "+1 Punkt je Pass über Außenspieler.",
+              "Gegner +1 Punkt pro Tor."
+            ],
+            "coachingpunkte": [
+              "Breite bewusst nutzen.",
+              "Seitlich Passwinkel öffnen.",
+              "Erster Kontakt in Spielrichtung."
+            ],
+            "varianten": [
+              "Außenspieler nur 1 Kontakt.",
+              "Pflicht: Seitenwechsel vor Torabschluss."
+            ],
+            "aktion_ende": "Aktion endet bei Tor, Ausball oder Punktwertung.",
+            "wechsel": "Nach 5 Angriffen Seitenwechsel. Nach 10 Minuten Außenspieler rotieren.",
+            "media": ""
+          },
+          {
+            "titel": "Türen-Pass Spiel",
+            "organisation": "Feld 30x20 m, an den Seitenlinien je 3 'Türen' (Hütchenabstand 2 m). 4v4 im Feld. Angreifer starten mit Ball zentral. Gegner verteilen sich kompakt.",
+            "ablauf": "Angreifer: Ball durch eine Tür zu Mitspieler passen. Gegner: Pässe durch Türen verhindern und nach Ballgewinn auf 2 Minitore abschließen.",
+            "regeln": [
+              "Ball muss durch Tür zum Mitspieler gelangen und kontrolliert werden."
+            ],
+            "wertung": [
+              "1 Punkt je erfolgreichem Türpass.",
+              "Gegner: 1 Punkt je Tor."
+            ],
+            "coachingpunkte": [
+              "Freilaufen vor Tür.",
+              "Timing des Passes beachten.",
+              "Offene Körperstellung zur Spielfortsetzung."
+            ],
+            "varianten": [
+              "Türpass nur diagonal erlaubt.",
+              "2 Türen hintereinander = doppelter Punkt."
+            ],
+            "aktion_ende": "Aktion endet bei Tor, Ausball oder Punktwertung.",
+            "wechsel": "Nach 3 Minuten Angriff ↔ Verteidigung wechseln.",
+            "media": ""
+          },
+          {
+            "titel": "Kurz-Lang-Kombination",
+            "organisation": "Feld 30x25 m mit 2 Minitoren. 4v4. Markierung einer kurzen Zone (5 m vor Ballführendem) und einer langen Zone (5 m hinter Verteidigern).",
+            "ablauf": "Angreifer: Kombination aus einem kurzen Anspiel (Spieler kommt entgegen) und anschließendem langen Ball in Tiefe. Gegner: Ball verteidigen und nach Ballgewinn auf Minitore kontern.",
+            "regeln": [
+              "Tor zählt nur, wenn vorher die Sequenz Kurz → Lang gespielt wurde."
+            ],
+            "wertung": [
+              "+1 Punkt für gültige Sequenz.",
+              "+1 Punkt für Tor."
+            ],
+            "coachingpunkte": [
+              "Einer kommt entgegen, einer startet in Tiefe.",
+              "Passqualität sichern.",
+              "Timing zwischen kurz und lang beachten."
+            ],
+            "varianten": [
+              "Zusatzjoker im Zentrum einbauen.",
+              "Pflicht: diagonaler Pass beim langen Ball."
+            ],
+            "aktion_ende": "Aktion endet nach Tor, Ausball oder wenn Sequenz nicht erfüllt.",
+            "wechsel": "Nach 5 Angriffen Rollen wechseln.",
+            "media": ""
+          },
+          {
+            "titel": "Breite bindet – Mitte frei",
+            "organisation": "Feld 25x30 m. Markierung von Flügelzonen (je 3 m breit) mit Hütchen. 4v4. Angreifer starten mit Ball zentral. Gegner verteilen sich 4v4.",
+            "ablauf": "Angreifer: Ball in Flügelzone annehmen, dann in Mitte verlagern und Torabschluss suchen. Gegner: Ball erobern und in Flügelzone dribbeln.",
+            "regeln": [
+              "Ballannahme in Flügelzone muss kontrolliert sein."
+            ],
+            "wertung": [
+              "+1 Punkt für Flügelannahme.",
+              "+1 Punkt für Tor nach Verlagerung.",
+              "Gegner: 1 Punkt für Dribbling in Flügelzone."
+            ],
+            "coachingpunkte": [
+              "Ballfern breit bleiben.",
+              "Nach Verlagerung Mitte schnell besetzen.",
+              "Blickkontakt Ballführender ↔ Mitspieler."
+            ],
+            "varianten": [
+              "Treffer doppelt, wenn Tor nach nur 3 Pässen erzielt wird.",
+              "Kontaktlimit: max. 2 in Flügelzone."
+            ],
+            "aktion_ende": "Aktion endet bei Tor, Ausball oder Punktwertung.",
+            "wechsel": "Nach 2 Minuten Angriff ↔ Verteidigung wechseln.",
+            "media": ""
+          },
+          {
+            "titel": "Torabschluss nach Seitenwechsel",
+            "organisation": "Feld 30x20 m mit 2 Toren und Torhütern. 5v5. Markierung einer Seitenwechselzone (mittig mit 2 Hütchenlinien).",
+            "ablauf": "Angreifer: Vor Torabschluss muss Ball die Seitenwechselzone durchqueren. Gegner: Ball erobern und selbst Torabschluss suchen.",
+            "regeln": [
+              "Seitenwechsel muss kontrolliert gespielt werden."
+            ],
+            "wertung": [
+              "+1 Punkt für erfolgreichen Seitenwechsel.",
+              "+1 Punkt für Tor.",
+              "Gegner: +1 pro Tor."
+            ],
+            "coachingpunkte": [
+              "Seitlich freilaufen, um Spiel zu öffnen.",
+              "Passschärfe beim Seitenwechsel.",
+              "Erster Kontakt nach Seitenwechsel zielgerichtet."
+            ],
+            "varianten": [
+              "Zone enger machen für mehr Präzision.",
+              "Tor zählt doppelt, wenn Abschluss direkt nach Seitenwechsel."
+            ],
+            "aktion_ende": "Aktion endet bei Tor, Ausball oder Punktwertung.",
+            "wechsel": "Nach jedem Tor Ballbesitz wechseln. Nach 5 Minuten Rollen tauschen.",
+            "media": ""
+          }
+        ]
+      },
+      "E": {
+        "coaching_schwerpunkte": [
+          "Kinder lernen, bewusst Breite zu halten.",
+          "Erste Laufmuster: Einer bietet sich seitlich kurz, ein anderer startet tief.",
+          "Spieler nutzen freie Räume auf den Seiten.",
+          "Passqualität und offenes Anbieten betonen."
+        ],
+        "vorteile": [
+          "Spiel wird weniger zentriert, mehr Raum öffnet sich.",
+          "Kinder lernen, einfache Passdreiecke herzustellen."
+        ],
+        "nachteile": [
+          "Kinder verstecken sich hinter Gegenspielern.",
+          "Passwege werden zu nah angeboten."
+        ],
+        "coachingfragen": [
+          "Wer kann links/rechts helfen?",
+          "Wie kannst du dich so öffnen, dass du in Spielrichtung spielen kannst?",
+          "Wohin geht dein erster Kontakt?"
+        ],
+        "spielformen": [
+          {
+            "titel": "Dreiecks-Pass links/rechts",
+            "organisation": "Feld 25x25 m mit Hütchen markiert. 4v4 + 2 neutrale Außenspieler an den Seitenlinien. Angreifer starten mit Ball zentral. Gegner verteilen sich 4v4 im Feld.",
+            "ablauf": "Angreifer: mindestens ein Pass nach links oder rechts zum Außenspieler, bevor Torabschluss möglich ist. Gegner: Ball erobern und schnell in 2 Minitore auf gegenüberliegender Grundlinie kontern.",
+            "regeln": [
+              "Außenspieler max. 2 Kontakte.",
+              "Nur flache Zuspiele erlaubt."
+            ],
+            "wertung": [
+              "+1 Punkt je Pass über Außenspieler.",
+              "Gegner +1 Punkt pro Tor."
+            ],
+            "coachingpunkte": [
+              "Breite bewusst nutzen.",
+              "Seitlich Passwinkel öffnen.",
+              "Erster Kontakt in Spielrichtung."
+            ],
+            "varianten": [
+              "Außenspieler nur 1 Kontakt.",
+              "Pflicht: Seitenwechsel vor Torabschluss."
+            ],
+            "aktion_ende": "Aktion endet bei Tor, Ausball oder Punktwertung.",
+            "wechsel": "Nach 5 Angriffen Seitenwechsel. Nach 10 Minuten Außenspieler rotieren.",
+            "media": ""
+          },
+          {
+            "titel": "Türen-Pass Spiel",
+            "organisation": "Feld 30x20 m, an den Seitenlinien je 3 'Türen' (Hütchenabstand 2 m). 4v4 im Feld. Angreifer starten mit Ball zentral. Gegner verteilen sich kompakt.",
+            "ablauf": "Angreifer: Ball durch eine Tür zu Mitspieler passen. Gegner: Pässe durch Türen verhindern und nach Ballgewinn auf 2 Minitore abschließen.",
+            "regeln": [
+              "Ball muss durch Tür zum Mitspieler gelangen und kontrolliert werden."
+            ],
+            "wertung": [
+              "1 Punkt je erfolgreichem Türpass.",
+              "Gegner: 1 Punkt je Tor."
+            ],
+            "coachingpunkte": [
+              "Freilaufen vor Tür.",
+              "Timing des Passes beachten.",
+              "Offene Körperstellung zur Spielfortsetzung."
+            ],
+            "varianten": [
+              "Türpass nur diagonal erlaubt.",
+              "2 Türen hintereinander = doppelter Punkt."
+            ],
+            "aktion_ende": "Aktion endet bei Tor, Ausball oder Punktwertung.",
+            "wechsel": "Nach 3 Minuten Angriff ↔ Verteidigung wechseln.",
+            "media": ""
+          },
+          {
+            "titel": "Kurz-Lang-Kombination",
+            "organisation": "Feld 30x25 m mit 2 Minitoren. 4v4. Markierung einer kurzen Zone (5 m vor Ballführendem) und einer langen Zone (5 m hinter Verteidigern).",
+            "ablauf": "Angreifer: Kombination aus einem kurzen Anspiel (Spieler kommt entgegen) und anschließendem langen Ball in Tiefe. Gegner: Ball verteidigen und nach Ballgewinn auf Minitore kontern.",
+            "regeln": [
+              "Tor zählt nur, wenn vorher die Sequenz Kurz → Lang gespielt wurde."
+            ],
+            "wertung": [
+              "+1 Punkt für gültige Sequenz.",
+              "+1 Punkt für Tor."
+            ],
+            "coachingpunkte": [
+              "Einer kommt entgegen, einer startet in Tiefe.",
+              "Passqualität sichern.",
+              "Timing zwischen kurz und lang beachten."
+            ],
+            "varianten": [
+              "Zusatzjoker im Zentrum einbauen.",
+              "Pflicht: diagonaler Pass beim langen Ball."
+            ],
+            "aktion_ende": "Aktion endet nach Tor, Ausball oder wenn Sequenz nicht erfüllt.",
+            "wechsel": "Nach 5 Angriffen Rollen wechseln.",
+            "media": ""
+          },
+          {
+            "titel": "Breite bindet – Mitte frei",
+            "organisation": "Feld 25x30 m. Markierung von Flügelzonen (je 3 m breit) mit Hütchen. 4v4. Angreifer starten mit Ball zentral. Gegner verteilen sich 4v4.",
+            "ablauf": "Angreifer: Ball in Flügelzone annehmen, dann in Mitte verlagern und Torabschluss suchen. Gegner: Ball erobern und in Flügelzone dribbeln.",
+            "regeln": [
+              "Ballannahme in Flügelzone muss kontrolliert sein."
+            ],
+            "wertung": [
+              "+1 Punkt für Flügelannahme.",
+              "+1 Punkt für Tor nach Verlagerung.",
+              "Gegner: 1 Punkt für Dribbling in Flügelzone."
+            ],
+            "coachingpunkte": [
+              "Ballfern breit bleiben.",
+              "Nach Verlagerung Mitte schnell besetzen.",
+              "Blickkontakt Ballführender ↔ Mitspieler."
+            ],
+            "varianten": [
+              "Treffer doppelt, wenn Tor nach nur 3 Pässen erzielt wird.",
+              "Kontaktlimit: max. 2 in Flügelzone."
+            ],
+            "aktion_ende": "Aktion endet bei Tor, Ausball oder Punktwertung.",
+            "wechsel": "Nach 2 Minuten Angriff ↔ Verteidigung wechseln.",
+            "media": ""
+          },
+          {
+            "titel": "Torabschluss nach Seitenwechsel",
+            "organisation": "Feld 30x20 m mit 2 Toren und Torhütern. 5v5. Markierung einer Seitenwechselzone (mittig mit 2 Hütchenlinien).",
+            "ablauf": "Angreifer: Vor Torabschluss muss Ball die Seitenwechselzone durchqueren. Gegner: Ball erobern und selbst Torabschluss suchen.",
+            "regeln": [
+              "Seitenwechsel muss kontrolliert gespielt werden."
+            ],
+            "wertung": [
+              "+1 Punkt für erfolgreichen Seitenwechsel.",
+              "+1 Punkt für Tor.",
+              "Gegner: +1 pro Tor."
+            ],
+            "coachingpunkte": [
+              "Seitlich freilaufen, um Spiel zu öffnen.",
+              "Passschärfe beim Seitenwechsel.",
+              "Erster Kontakt nach Seitenwechsel zielgerichtet."
+            ],
+            "varianten": [
+              "Zone enger machen für mehr Präzision.",
+              "Tor zählt doppelt, wenn Abschluss direkt nach Seitenwechsel."
+            ],
+            "aktion_ende": "Aktion endet bei Tor, Ausball oder Punktwertung.",
+            "wechsel": "Nach jedem Tor Ballbesitz wechseln. Nach 5 Minuten Rollen tauschen.",
+            "media": ""
+          }
+        ]
+      },
+      "D": {
+        "coaching_schwerpunkte": [
+          "Seitliche Anspielstationen gezielt nutzen, um Pressinglinien zu brechen.",
+          "Diagonale Passoptionen schaffen (links/rechts versetzt anbieten).",
+          "Kombination mit Prinzip: 'Erst Laufweg, dann Passweg'.",
+          "Nachrücken nach seitlichem Anspiel."
+        ],
+        "vorteile": [
+          "Bessere Staffelung in Breite.",
+          "Pressing wird schwieriger für den Gegner.",
+          "Variabilität im Spielaufbau."
+        ],
+        "nachteile": [
+          "Zu frühe Ballforderung mit Rücken zum Spiel.",
+          "Spieler stehen zu nah und engen Räume ein."
+        ],
+        "coachingfragen": [
+          "Wie kannst du dich seitlich so zeigen, dass du offen spielst?",
+          "Wer rückt nach, wenn du angespielt wirst?",
+          "Ist der Diagonalpass frei?"
+        ],
+        "spielformen": [
+          {
+            "titel": "Außenbahn-Kombination",
+            "organisation": "Feld 40x30 m, markiert mit Hütchen. 5v5 + 2 Flügelspieler (neutral) in markierten Flügelzonen (3 m breit). Angreifer starten mit Ball bei Innenverteidiger. Gegner in 5er-Block, 2 Angreifer vorne, 3 dahinter.",
+            "ablauf": "Angreifer: Ball gezielt auf Außenbahn spielen, von dort Kombination in Zentrum. Gegner: kompakt stehen, Ball erobern und auf 2 Minitore abschließen.",
+            "regeln": [
+              "Flügelspieler max. 2 Kontakte.",
+              "Tore zählen nur nach vorherigem Außenbahn-Anspiel."
+            ],
+            "wertung": [
+              "+1 Punkt für Außenbahn-Anspiel.",
+              "+1 Punkt für Tor.",
+              "Gegner: 1 Punkt pro Tor."
+            ],
+            "coachingpunkte": [
+              "Flügel bewusst nutzen.",
+              "Innenräume freiziehen durch Breite.",
+              "Erster Kontakt vorwärts aus Flügelzone."
+            ],
+            "varianten": [
+              "Flügelspieler nur 1 Kontakt.",
+              "Treffer doppelt nach direkter Verlagerung von außen nach innen."
+            ],
+            "aktion_ende": "Aktion endet nach Tor, Ausball oder Punktwertung.",
+            "wechsel": "Nach 5 Angriffen Angriff ↔ Verteidigung wechseln.",
+            "media": ""
+          },
+          {
+            "titel": "Doppelpass Außen – Zentrum",
+            "organisation": "Feld 35x25 m. 4v4 + 2 neutrale Außenspieler. Außenspieler stehen auf Hütchenlinien an den Seiten. Angreifer starten mit Ball zentral. Gegner verteilen sich 4v4.",
+            "ablauf": "Angreifer: Doppelpass mit Außenspieler und danach sofortiger Pass ins Zentrum. Gegner: Ball erobern und selbst Torabschluss auf 2 Minitore suchen.",
+            "regeln": [
+              "Doppelpass über Außenspieler Pflicht vor Torabschluss."
+            ],
+            "wertung": [
+              "+1 Punkt für gültigen Doppelpass-Angriff.",
+              "+1 Punkt für Tor.",
+              "Gegner: 1 Punkt pro Tor."
+            ],
+            "coachingpunkte": [
+              "Sauberes Klatschspiel üben.",
+              "Passqualität beim Rückpass sichern.",
+              "Timing des Laufweges in Zentrum."
+            ],
+            "varianten": [
+              "Außenspieler nur 1 Kontakt.",
+              "Pflicht: Angriff über beide Außenseiten in Folge."
+            ],
+            "aktion_ende": "Aktion endet bei Tor, Ausball oder wenn kein Doppelpass gespielt wird.",
+            "wechsel": "Nach jedem Tor neuer Ball von Trainer. Nach 3 Minuten Rollen wechseln.",
+            "media": ""
+          },
+          {
+            "titel": "Positionsspiel mit Seitenwechsel",
+            "organisation": "Feld 40x25 m in 3 Zonen geteilt (mittig + 2 Flügelzonen je 5 m breit). 5v5 im Feld. Angreifer starten mit Ball in Mittelzone. Gegner kompakt vor eigenem Tor.",
+            "ablauf": "Angreifer: Ball muss vor Torabschluss mindestens einmal durch Flügelzone gespielt werden. Gegner: Ball erobern und in Mittelzone kontern.",
+            "regeln": [
+              "Ball muss in Flügelzone kontrolliert angenommen werden."
+            ],
+            "wertung": [
+              "+1 Punkt für gültigen Flügelangriff.",
+              "+1 für Tor.",
+              "Gegner: 1 Punkt für Konter in Mittelzone."
+            ],
+            "coachingpunkte": [
+              "Zonen bewusst nutzen.",
+              "Seitenwechsel gezielt ansteuern.",
+              "Offene Stellung bei Ballannahme."
+            ],
+            "varianten": [
+              "Tor zählt doppelt nach schnellem Seitenwechsel (max. 3 Pässe).",
+              "Zonen enger machen."
+            ],
+            "aktion_ende": "Aktion endet bei Tor, Ausball oder Punktwertung.",
+            "wechsel": "Nach 5 Angriffen wechseln die Rollen.",
+            "media": ""
+          },
+          {
+            "titel": "Überzahl über Flügel",
+            "organisation": "Feld 40x30 m, markiert mit Hütchen. 5v4 (Überzahl Angreifer). Flügelzonen 3 m breit markiert. Angreifer starten mit Ball bei Innenverteidiger. Gegner mit 4 Spielern kompakt vor eigenem Tor.",
+            "ablauf": "Angreifer: Überzahl nutzen, Ball gezielt in Flügelzonen spielen und Abschluss vorbereiten. Gegner: Ball verteidigen und Konter durch Zentrum.",
+            "regeln": [
+              "Tor zählt nur, wenn vorher ein Flügelangriff gespielt wurde."
+            ],
+            "wertung": [
+              "+1 Punkt für gültigen Flügelangriff.",
+              "+1 Punkt für Tor.",
+              "Gegner: 1 Punkt pro Tor nach Konter."
+            ],
+            "coachingpunkte": [
+              "Überzahl bewusst ausspielen.",
+              "Breite halten, Lücken suchen.",
+              "Timing der Läufe ins Zentrum."
+            ],
+            "varianten": [
+              "Neutralen Joker im Zentrum einbauen.",
+              "Kontaktlimit: 2 pro Aktion."
+            ],
+            "aktion_ende": "Aktion endet nach Tor, Ausball oder Punktwertung.",
+            "wechsel": "Nach 3 Minuten Rollen wechseln.",
+            "media": ""
+          },
+          {
+            "titel": "Seitenwechsel unter Druck",
+            "organisation": "Feld 40x30 m, 6v6. Spielfeld in 3 Querzonen geteilt (links, Mitte, rechts). Angreifer starten mit Ball bei Torhüter. Gegner im 6er-Block im Mittelfeld.",
+            "ablauf": "Angreifer: Ball muss mindestens 1-mal die Spielfeldseite wechseln, bevor Torabschluss gesucht wird. Gegner: Pressing in Mittelfeldzone, Ball gewinnen und Kontertor.",
+            "regeln": [
+              "Tor nur gültig, wenn Seitenwechsel erfolgt ist."
+            ],
+            "wertung": [
+              "+1 Punkt für Seitenwechsel.",
+              "+1 Punkt für Tor.",
+              "Gegner: 1 Punkt pro Kontertor."
+            ],
+            "coachingpunkte": [
+              "Seitenwechsel schnell ausführen.",
+              "Offene Stellung beim Anbieten.",
+              "Ballführenden aktiv unterstützen."
+            ],
+            "varianten": [
+              "Tor zählt doppelt, wenn Seitenwechsel in weniger als 5 Pässen gelingt.",
+              "Eine Zone neutral (keine Verteidiger)."
+            ],
+            "aktion_ende": "Aktion endet bei Tor, Ausball oder Punktwertung.",
+            "wechsel": "Nach 5 Angriffen Angriff ↔ Verteidigung wechseln.",
+            "media": ""
+          }
+        ]
+      },
+      "C": {
+        "coaching_schwerpunkte": [
+          "Seitliche Positionierung mit Gegnerbindung.",
+          "Breite und Tiefe optimal kombinieren.",
+          "Gegner durch seitliche Läufe manipulieren."
+        ],
+        "vorteile": [
+          "Gegner werden gezielt auseinandergezogen.",
+          "Zentrale Räume werden systematisch geöffnet."
+        ],
+        "nachteile": [
+          "Zu statische seitliche Positionierung.",
+          "Verlust der Spielkontrolle."
+        ],
+        "coachingfragen": [
+          "Wen bindest du mit deiner Position?",
+          "Wo öffnest du Raum für den Partner?",
+          "Kannst du seitlich und diagonal spielen?"
+        ],
+        "spielformen": [
+          {
+            "titel": "Überladen – Verlagerung",
+            "organisation": "Halbfeld 50x40 m. 7v7 + 2 neutrale Außenspieler. Flügelzonen (je 5 m breit) mit Hütchen markiert. Angreifer starten mit Ball beim Innenverteidiger. Gegner kompakt im 7er-Block.",
+            "ablauf": "Angreifer: Seite bewusst überladen, dann schnellen Verlagerungspass auf ballferne Seite. Gegner: Pressing auf ballnaher Seite, Ball erobern und schnell kontern.",
+            "regeln": [
+              "Tor zählt nur, wenn zuvor Verlagerung gespielt wurde."
+            ],
+            "wertung": [
+              "+1 Punkt für gültige Verlagerung.",
+              "+1 für Tor.",
+              "Gegner: 1 Punkt pro Kontertor."
+            ],
+            "coachingpunkte": [
+              "Überladung bewusst erzeugen.",
+              "Ballfernen Flügel im richtigen Moment anspielen.",
+              "Breite gezielt einsetzen."
+            ],
+            "varianten": [
+              "Ballferner Außenspieler Joker mit 1 Kontakt.",
+              "Treffer doppelt nach direkter Verlagerung → Abschluss."
+            ],
+            "aktion_ende": "Aktion endet bei Tor, Ausball oder Punktwertung.",
+            "wechsel": "Nach 5 Angriffen Angriff ↔ Verteidigung wechseln.",
+            "media": ""
+          },
+          {
+            "titel": "Diagonal durch Zentrum",
+            "organisation": "Feld 45x35 m, in 3 vertikale Zonen geteilt. 6v6. Angreifer starten mit Ball bei Sechser. Gegner in 6er-Kompaktblock.",
+            "ablauf": "Angreifer: Ball in Flügelzone spielen, von dort diagonaler Pass ins Zentrum. Gegner: Passwege schließen und nach Balleroberung Konter über Flügel.",
+            "regeln": [
+              "Diagonalpass ins Zentrum Pflicht vor Torabschluss."
+            ],
+            "wertung": [
+              "+1 Punkt für diagonalen Pass ins Zentrum.",
+              "+1 für Tor.",
+              "Gegner: 1 Punkt pro Kontertor."
+            ],
+            "coachingpunkte": [
+              "Diagonalpässe bewusst suchen.",
+              "Seitliche Anspielstationen nutzen.",
+              "Körper offen in Spielrichtung."
+            ],
+            "varianten": [
+              "Nur ein Kontakt in Flügelzone.",
+              "Tor zählt doppelt nach Direktpass diagonal."
+            ],
+            "aktion_ende": "Aktion endet bei Tor, Ausball oder Punktwertung.",
+            "wechsel": "Nach 3 Minuten Rollen tauschen.",
+            "media": ""
+          },
+          {
+            "titel": "Kurz – Klatsch – Tief außen",
+            "organisation": "Feld 40x30 m. 5v5. Außenzonen mit Hütchen markiert. Angreifer starten mit Ball zentral. Gegner in 5er-Block.",
+            "ablauf": "Angreifer: Kombination = kurzer Pass auf Außenspieler → Klatsch zurück → tiefer Lauf in Flügelzone. Gegner: Pässe abfangen, nach Ballgewinn direkt aufs Tor kontern.",
+            "regeln": [
+              "Tor zählt nur, wenn Kurz–Klatsch–Tief-Sequenz gespielt wurde."
+            ],
+            "wertung": [
+              "+1 Punkt für gültige Sequenz.",
+              "+1 für Tor.",
+              "Gegner: 1 Punkt pro Tor."
+            ],
+            "coachingpunkte": [
+              "Timing Lauf in Tiefe.",
+              "Ballführenden binden, Mitspieler freispielen.",
+              "Seitliche Anspiele vorbereiten."
+            ],
+            "varianten": [
+              "Pflicht: Ball auf beiden Seiten gespielt.",
+              "Neutraler Joker im Zentrum einsetzen."
+            ],
+            "aktion_ende": "Aktion endet bei Tor, Ausball oder Punktwertung.",
+            "wechsel": "Nach jedem Tor Ball vom Torwart einspielen. Nach 5 Minuten Rollen wechseln.",
+            "media": ""
+          },
+          {
+            "titel": "Halbraum-Nutzung nach Außenpass",
+            "organisation": "Feld 45x35 m. 6v6 + 2 neutrale Flügelspieler. Halbraumzonen (je 5 m breit, neben Zentrum) mit Hütchen markiert. Angreifer starten mit Ball bei Innenverteidiger. Gegner 6er-Block im Mittelfeld.",
+            "ablauf": "Angreifer: Ball zuerst nach außen, dann gezielt in Halbraum spielen. Gegner: Kompakt bleiben, nach Ballgewinn schnell in Halbraum kontern.",
+            "regeln": [
+              "Tor zählt nur nach vorheriger Ballannahme im Halbraum."
+            ],
+            "wertung": [
+              "+1 Punkt für Halbraum-Annahme.",
+              "+1 Punkt für Tor.",
+              "Gegner: 1 Punkt pro Konter durch Halbraum."
+            ],
+            "coachingpunkte": [
+              "Halbraum bewusst nutzen.",
+              "Breite als Vorbereitung für Halbraumspiel.",
+              "Erster Kontakt offen in Spielrichtung."
+            ],
+            "varianten": [
+              "Halbraum enger markieren.",
+              "Tor doppelt nach direkter Halbraum-Verlagerung."
+            ],
+            "aktion_ende": "Aktion endet nach Tor, Ausball oder Punktwertung.",
+            "wechsel": "Nach 4 Minuten Rollen wechseln.",
+            "media": ""
+          },
+          {
+            "titel": "Pressing locken – Außen lösen",
+            "organisation": "Halbfeld 50x40 m. 7v7. Flügelzonen mit Hütchen (5 m breit). Angreifer starten mit Ball beim Torwart. Gegner presst hoch im 7er-Block.",
+            "ablauf": "Angreifer: Gegner ins Zentrum locken, dann über Außenbahn lösen und Torabschluss suchen. Gegner: Pressing nutzen, Ball erobern und Torabschluss.",
+            "regeln": [
+              "Tor zählt nur, wenn Ball über Außenbahn gespielt wurde."
+            ],
+            "wertung": [
+              "+1 Punkt für erfolgreiches Herausspielen über Außen.",
+              "+1 Punkt für Tor.",
+              "Gegner: 1 Punkt pro Tor."
+            ],
+            "coachingpunkte": [
+              "Pressing bewusst anlocken.",
+              "Ball schnell auf Außenbahn verlagern.",
+              "Seitliche Laufwege vorbereiten."
+            ],
+            "varianten": [
+              "Tor doppelt nach schneller Umschaltaktion außen.",
+              "Joker außen als Hilfsspieler einbauen."
+            ],
+            "aktion_ende": "Aktion endet nach Tor, Ausball oder Punktwertung.",
+            "wechsel": "Nach 5 Angriffen Angriff ↔ Verteidigung wechseln.",
+            "media": ""
+          }
+        ]
+      },
+      "B": {
+        "coaching_schwerpunkte": [
+          "Seitliche Positionierung mit Pressingresistenz.",
+          "Breite und Tiefe situationsabhängig nutzen.",
+          "Gegner durch seitliche Läufe überlisten."
+        ],
+        "vorteile": [
+          "Höchste Variabilität in der Breite.",
+          "Gegner werden systematisch überlistet."
+        ],
+        "nachteile": [
+          "Zu komplexe seitliche Bewegungen.",
+          "Verlust der Spielkontrolle."
+        ],
+        "coachingfragen": [
+          "Welche seitliche Position ist optimal?",
+          "Wie überlistest du den Gegner?",
+          "Kannst du seitlich und vertikal spielen?"
+        ],
+        "spielformen": [
+          {
+            "titel": "Seitenüberladung – schneller Wechsel",
+            "organisation": "Halbfeld 55x45 m. 8v8 + 2 neutrale Außenspieler auf den Seitenlinien. Flügelzonen 5 m breit mit Hütchen markiert. Angreifer starten mit Ball bei Innenverteidiger. Gegner 8er-Block im Mittelfeld.",
+            "ablauf": "Angreifer: Ballseite bewusst überladen, dann schneller Wechsel auf ballferne Seite und Abschluss. Gegner: Pressing auf Ballseite, Ball erobern und in Minitore kontern.",
+            "regeln": [
+              "Tor zählt nur, wenn vor Abschluss Seitenwechsel erfolgte."
+            ],
+            "wertung": [
+              "+1 Punkt für gültigen Seitenwechsel.",
+              "+1 für Tor.",
+              "Gegner: 1 Punkt pro Kontertor."
+            ],
+            "coachingpunkte": [
+              "Überladung provozieren.",
+              "Ballfernen Spieler im richtigen Moment einsetzen.",
+              "Breite als taktisches Mittel nutzen."
+            ],
+            "varianten": [
+              "Außenspieler nur 1 Kontakt.",
+              "Tor doppelt nach direkter Verlagerung mit Abschluss ≤6 Sekunden."
+            ],
+            "aktion_ende": "Aktion endet bei Tor, Ausball oder Punktwertung.",
+            "wechsel": "Nach 5 Angriffen Angriff ↔ Verteidigung wechseln.",
+            "media": ""
+          },
+          {
+            "titel": "Drittmannlauf über Flügel",
+            "organisation": "Feld 50x40 m. 7v7. Angreifer starten mit Ball bei Sechser. Flügelzonen mit Hütchen (5 m breit). Gegner kompakt im 7er-Block.",
+            "ablauf": "Angreifer: Pass auf Flügel → Klatsch zurück → dritter Spieler startet Lauf in Tiefe. Gegner: Ball verteidigen und nach Ballgewinn auf Großtor kontern.",
+            "regeln": [
+              "Tor zählt nur nach gültiger Drittmann-Sequenz."
+            ],
+            "wertung": [
+              "+1 Punkt für Sequenz.",
+              "+1 für Tor.",
+              "Gegner: 1 Punkt pro Tor."
+            ],
+            "coachingpunkte": [
+              "Laufwege klar abstimmen.",
+              "Timing beim dritten Mann beachten.",
+              "Breite zum Vorbereiten nutzen."
+            ],
+            "varianten": [
+              "Pflicht: Drittmannlauf über beide Seiten abwechselnd.",
+              "Kontaktlimit 2."
+            ],
+            "aktion_ende": "Aktion endet nach Tor, Ausball oder wenn Sequenz nicht gespielt wird.",
+            "wechsel": "Nach jedem Tor neuer Ball vom Torwart. Nach 5 Minuten Rollen tauschen.",
+            "media": ""
+          },
+          {
+            "titel": "Lockpass – Seitenverlagerung",
+            "organisation": "Halbfeld 55x40 m. 8v8. Angreifer starten mit Ball bei Innenverteidiger. Flügelzonen mit Hütchen markiert (5 m breit). Gegner im 8er-Block.",
+            "ablauf": "Angreifer: Ballführender lockt Verteidiger an, spielt Rückpass, danach sofort Verlagerung auf ballferne Seite. Gegner: Pressen ballnah, nach Ballgewinn schnelles Umschalten.",
+            "regeln": [
+              "Tor zählt nur nach Lockpass + Seitenverlagerung."
+            ],
+            "wertung": [
+              "+1 Punkt für Sequenz.",
+              "+1 für Tor.",
+              "Gegner: 1 Punkt pro Tor."
+            ],
+            "coachingpunkte": [
+              "Lockbewegung bewusst einbauen.",
+              "Rückpass gezielt nutzen, um Gegner rauszuziehen.",
+              "Ballferne Seite schnell nutzen."
+            ],
+            "varianten": [
+              "Tor doppelt nach direkter Seitenverlagerung.",
+              "Kontaktlimit: max. 2 pro Spieler."
+            ],
+            "aktion_ende": "Aktion endet bei Tor, Ausball oder Punktwertung.",
+            "wechsel": "Nach 4 Minuten Rollen wechseln.",
+            "media": ""
+          },
+          {
+            "titel": "Seitenwechsel im Aufbau gegen Pressing",
+            "organisation": "Halbfeld 55x45 m. 9v9. Gegner formiert hohes Pressing (3-3-3). Angreifer starten mit Ball beim Torwart. Flügelzonen 5 m markiert.",
+            "ablauf": "Angreifer: Ball durch schnelle Seitenwechsel gegen Pressing lösen und Torabschluss vorbereiten. Gegner: Pressing intensiv durchziehen, nach Ballgewinn sofortiger Torabschluss.",
+            "regeln": [
+              "Tor zählt nur nach mindestens einem Seitenwechsel im Aufbau."
+            ],
+            "wertung": [
+              "+1 Punkt für Seitenwechsel.",
+              "+1 Punkt für Tor.",
+              "Gegner: 1 Punkt pro Tor."
+            ],
+            "coachingpunkte": [
+              "Seitenwechsel früh erkennen.",
+              "Körperstellung offen für Spielfortsetzung.",
+              "Ballführenden gezielt unterstützen."
+            ],
+            "varianten": [
+              "Pressingintensität variieren.",
+              "Tor doppelt nach 2 schnellen Seitenwechseln."
+            ],
+            "aktion_ende": "Aktion endet nach Tor, Ausball oder Punktwertung.",
+            "wechsel": "Nach 5 Angriffen Angriff ↔ Verteidigung wechseln.",
+            "media": ""
+          },
+          {
+            "titel": "Diagonalpass nach Seitenverlagerung",
+            "organisation": "Feld 50x40 m. 8v8. Spielfeld mit Hütchen in 3 vertikale Zonen geteilt (links, Mitte, rechts). Angreifer starten mit Ball bei Sechser. Gegner im 8er-Block.",
+            "ablauf": "Angreifer: Erst Seitenverlagerung, danach diagonaler Pass in Tiefe. Gegner: Passwege schließen, nach Ballgewinn schnelles Umschalten.",
+            "regeln": [
+              "Tor zählt nur, wenn Sequenz Seitenwechsel + Diagonalpass gespielt wurde."
+            ],
+            "wertung": [
+              "+1 Punkt für gültige Sequenz.",
+              "+1 für Tor.",
+              "Gegner: 1 Punkt pro Tor."
+            ],
+            "coachingpunkte": [
+              "Seitenwechsel bewusst vorbereiten.",
+              "Diagonalpass als Durchbruch nutzen.",
+              "Seitliche Anbieteformen beachten."
+            ],
+            "varianten": [
+              "Tor doppelt, wenn Angriff ≤8 Sekunden nach Diagonalpass abgeschlossen wird.",
+              "Zonen enger markieren."
+            ],
+            "aktion_ende": "Aktion endet nach Tor, Ausball oder Punktwertung.",
+            "wechsel": "Nach jedem Tor neuer Ball vom Torwart. Nach 6 Minuten Rollen wechseln.",
+            "media": ""
+          }
+        ]
+      },
+      "A": {
+        "coaching_schwerpunkte": [
+          "Seitliche Positionierung mit höchster Variabilität.",
+          "Breite und Tiefe situationsabhängig optimieren.",
+          "Gegner durch seitliche Läufe überraschen."
+        ],
+        "vorteile": [
+          "Höchste Spielschnelligkeit in der Breite.",
+          "Gegner werden überrascht und überlistet."
+        ],
+        "nachteile": [
+          "Zu riskante seitliche Bewegungen.",
+          "Verlust der Spielkontrolle."
+        ],
+        "coachingfragen": [
+          "Welche seitliche Position überrascht?",
+          "Wie überlistest du den Gegner am besten?",
+          "Kannst du seitlich und diagonal spielen?"
+        ],
+        "spielformen": [
+          {
+            "titel": "Pressing brechen über Seitenwechsel",
+            "organisation": "Großfeld 70x60 m (halbes Spielfeld). 10v10. Gegner formiert hohes 4-4-2 Pressing. Angreifer starten mit Ball beim Torwart. Flügelzonen je 5 m markiert.",
+            "ablauf": "Angreifer: Gegner an einer Seite binden, dann durch Seitenwechsel Pressing überspielen und Torabschluss suchen. Gegner: Ballgewinne erzwingen und schnell kontern.",
+            "regeln": [
+              "Tor zählt nur, wenn zuvor ein Seitenwechsel gespielt wurde."
+            ],
+            "wertung": [
+              "+1 Punkt für gültigen Seitenwechsel.",
+              "+1 für Tor.",
+              "Gegner: 1 Punkt pro Kontertor."
+            ],
+            "coachingpunkte": [
+              "Pressinglinie erkennen.",
+              "Breite bewusst halten.",
+              "Schnelles Spiel nach Verlagerung."
+            ],
+            "varianten": [
+              "Tor doppelt nach direkter Verlagerung mit Torabschluss ≤8 Sekunden.",
+              "Pressingintensität variieren."
+            ],
+            "aktion_ende": "Aktion endet bei Tor, Ausball oder Punktwertung.",
+            "wechsel": "Nach 5 Angriffen Angriff ↔ Verteidigung wechseln.",
+            "media": ""
+          },
+          {
+            "titel": "Diagonalpass nach Seitenverlagerung",
+            "organisation": "Halbfeld 60x50 m. 9v9. Spielfeld in 3 vertikale Zonen eingeteilt (links, Mitte, rechts). Angreifer starten mit Ball bei Innenverteidiger. Gegner im 9er-Block.",
+            "ablauf": "Angreifer: Ball auf eine Seite verlagern, von dort diagonaler Pass hinter die Kette. Gegner: Passwege schließen, nach Ballgewinn kontern.",
+            "regeln": [
+              "Tor nur gültig nach Sequenz Seitenwechsel + Diagonalpass."
+            ],
+            "wertung": [
+              "+1 Punkt für gültige Sequenz.",
+              "+1 für Tor.",
+              "Gegner: 1 Punkt pro Kontertor."
+            ],
+            "coachingpunkte": [
+              "Seitliche Anspielstationen vorbereiten.",
+              "Timing des Diagonalpasses beachten.",
+              "Körperstellung offen in Tiefe."
+            ],
+            "varianten": [
+              "Tor doppelt, wenn nach Diagonalpass Direktabschluss.",
+              "Zonen enger machen."
+            ],
+            "aktion_ende": "Aktion endet bei Tor, Ausball oder Punktwertung.",
+            "wechsel": "Nach 6 Minuten Angriff ↔ Verteidigung wechseln.",
+            "media": ""
+          },
+          {
+            "titel": "Kurz – Klatsch – Seitenwechsel",
+            "organisation": "Halbfeld 55x45 m. 10v10. Flügelzonen mit Hütchen (5 m). Angreifer starten mit Ball bei Sechser. Gegner formieren 4-4-2 Mittelfeldpressing.",
+            "ablauf": "Angreifer: Ball kurz auf Außen → Klatsch zurück → sofortiger Seitenwechsel und Abschluss. Gegner: Pressing ballnah, nach Ballgewinn schnell umschalten.",
+            "regeln": [
+              "Tor zählt nur nach gültiger Sequenz."
+            ],
+            "wertung": [
+              "+1 Punkt für Sequenz.",
+              "+1 Punkt für Tor.",
+              "Gegner: 1 Punkt pro Tor."
+            ],
+            "coachingpunkte": [
+              "Kurzpass präzise spielen.",
+              "Ballführenden entlasten durch Rückpass.",
+              "Seitenwechsel gezielt und scharf spielen."
+            ],
+            "varianten": [
+              "Tor doppelt, wenn nach Sequenz innerhalb 6 Sekunden Tor erzielt.",
+              "Kontaktlimit: 2 pro Spieler."
+            ],
+            "aktion_ende": "Aktion endet bei Tor, Ausball oder Punktwertung.",
+            "wechsel": "Nach jedem Tor neuer Ball vom Torwart. Nach 5 Minuten Rollen tauschen.",
+            "media": ""
+          },
+          {
+            "titel": "Außen locken – innen diagonal",
+            "organisation": "Halbfeld 60x50 m. 10v10. Flügelzonen mit Hütchen markiert (5 m). Angreifer starten mit Ball beim Torwart. Gegner im 4-1-4-1.",
+            "ablauf": "Angreifer: Ball bewusst außen halten, Gegner locken, dann diagonaler Pass ins Zentrum in Tiefe. Gegner: Ballgewinn auf Außen erzwingen, schnell in Mitte kontern.",
+            "regeln": [
+              "Tor zählt nur nach Sequenz außen locken + diagonal innen."
+            ],
+            "wertung": [
+              "+1 Punkt für gültige Sequenz.",
+              "+1 für Tor.",
+              "Gegner: 1 Punkt pro Kontertor."
+            ],
+            "coachingpunkte": [
+              "Außenbahn bewusst nutzen.",
+              "Diagonalpass gezielt einsetzen.",
+              "Gegner anlocken, Partner freispielen."
+            ],
+            "varianten": [
+              "Tor doppelt, wenn Diagonalpass direkt zum Torabschluss führt.",
+              "Abwehrlinie enger/weiter stellen."
+            ],
+            "aktion_ende": "Aktion endet bei Tor, Ausball oder Punktwertung.",
+            "wechsel": "Nach 5 Angriffen Angriff ↔ Verteidigung wechseln.",
+            "media": ""
+          },
+          {
+            "titel": "Schneller Doppelseitenwechsel",
+            "organisation": "Großfeld 70x60 m. 11v11. Gegner formiert tiefes 4-4-2. Angreifer starten mit Ball bei Innenverteidiger. Flügelzonen je 5 m markiert.",
+            "ablauf": "Angreifer: Ball in eine Flügelzone spielen, zurück ins Zentrum und sofortiger Seitenwechsel auf die andere Seite. Von dort Torabschluss. Gegner: Kompakt verteidigen, nach Ballgewinn Umschalten.",
+            "regeln": [
+              "Tor zählt nur nach mindestens zwei Seitenwechseln."
+            ],
+            "wertung": [
+              "+1 Punkt für einfachen Seitenwechsel.",
+              "+2 Punkte für doppelten Seitenwechsel mit Torabschluss.",
+              "Gegner: 1 Punkt pro Kontertor."
+            ],
+            "coachingpunkte": [
+              "Ballzirkulation gezielt einsetzen.",
+              "Geduldig Überladung aufbauen.",
+              "Ballferne Seite bewusst freihalten."
+            ],
+            "varianten": [
+              "Tor doppelt, wenn nach zweitem Seitenwechsel direkter Abschluss.",
+              "Pressinghöhe variieren."
+            ],
+            "aktion_ende": "Aktion endet nach Tor, Ausball oder Punktwertung.",
+            "wechsel": "Nach 8 Minuten Angriff ↔ Verteidigung wechseln.",
+            "media": ""
+          }
+        ]
+      }
+    },
+    "checkliste": [
+      "Hat der Ballführende mindestens eine Anspielstation links und rechts?",
+      "Sind die Mitspieler offen zum Spielfeld orientiert?",
+      "Wird Breite genutzt, um Gegner auseinanderzuziehen?",
+      "Wird nach Anspiel nachgerückt?"
+    ]
+  }
+]

@@ -1,0 +1,21 @@
+<%- include('partials/header') %>
+<section class="container narrow"><h1 class="page-title">Prinzipien-Explorer</h1>
+<form class="filter" method="get">
+<div class="filter-row">
+<label>Spielphasen</label><select name="phase" onchange="this.form.submit()">
+<option value="all" <%= phase==='all'?'selected':'' %>>Alle</option>
+<option value="ballbesitz_geordnet" <%= phase==='ballbesitz_geordnet'?'selected':'' %>>Ballbesitz (geordnet)</option>
+<option value="umschalten_nach_ballverlust" <%= phase==='umschalten_nach_ballverlust'?'selected':'' %>>Umschalten nach Ballverlust</option>
+<option value="verteidigen_geordnet" <%= phase==='verteidigen_geordnet'?'selected':'' %>>Verteidigen (geordnet)</option>
+<option value="umschalten_nach_ballgewinn" <%= phase==='umschalten_nach_ballgewinn'?'selected':'' %>>Umschalten nach Ballgewinn</option>
+</select>
+</div>
+<div class="filter-row">
+<label>Altersklassen</label><select name="age" onchange="this.form.submit()">
+<option value="all" <%= age==='all'?'selected':'' %>>Alle</option>
+<% ;['F','E','D','C','B','A'].forEach(a=>{ %><option value="<%= a %>" <%= age===a?'selected':'' %>><%= a %>-Jugend</option><% }) %>
+</select>
+</div>
+</form>
+<div class="grid"><% list.forEach(p=>{ %><a class="card" href="/principle/<%= p.id %>"><h3><%= p.title %></h3><p><%= p.explanation_short %></p><div class="meta"><span class="tag">Phase: <%= p.phase %></span></div></a><% }) %></div>
+</section><%- include('partials/footer') %>

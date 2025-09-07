@@ -1,0 +1,55 @@
+<%- include('partials/header') %>
+<section class="container narrow"><h1 class="page-title">Kontakt / Verein / Probetraining</h1>
+<% if (ok) { %><p class="success">Danke für deine Nachricht! Wir melden uns.</p><% } %>
+<form method="post" class="filter">
+<input name="name" placeholder="Name" required />
+<input name="email" placeholder="E-Mail" required />
+<input name="subject" placeholder="Betreff (optional)" />
+<textarea name="message" rows="5" placeholder="Nachricht" required></textarea>
+<button class="btn btn-primary">Absenden</button></form>
+<h3>MTV 1881 Ingolstadt e.V.</h3>
+<div class="two-col">
+<div>
+<h4>Kontakt</h4>
+<p><strong>Adresse:</strong><br>
+Friedhofstraße 10<br>
+85049 Ingolstadt</p>
+<p><strong>Telefon:</strong> 0841 – 34 633<br>
+<strong>Telefax:</strong> 0841 – 35 833<br>
+<strong>E-Mail:</strong> info@mtv-in.de<br>
+<strong>Internet:</strong> <a href="https://www.mtv-in.de" target="_blank">www.mtv-in.de</a></p>
+</div>
+<div>
+<h4>Öffnungszeiten</h4>
+<table style="width: 100%; border-collapse: collapse;">
+<tr><td><strong>Dienstag</strong></td><td>14:30 – 18:00 Uhr</td></tr>
+<tr><td><strong>Mittwoch</strong></td><td>10:00 – 12:00 Uhr</td></tr>
+<tr><td><strong>Donnerstag</strong></td><td>14:30 – 18:00 Uhr</td></tr>
+</table>
+</div>
+</div>
+<h4>Präsidium</h4>
+<div class="two-col">
+<div>
+<p><strong>Präsident</strong><br>
+Gerhard Bonschab<br>
+Albrecht-Dürerstr. 8b<br>
+85053 Ingolstadt<br>
+Tel: 0841/61 425</p>
+<p><strong>Vizepräsidentin (Liegenschaften)</strong><br>
+Klothilde Schmöller<br>
+Tassilostr. 12<br>
+85053 Ingolstadt<br>
+Tel: 0841/34 633</p>
+</div>
+<div>
+<p><strong>Vizepräsident (Leistungssport)</strong><br>
+Siegfried Hofweber<br>
+Mozartstr. 25<br>
+85098 Großmehring<br>
+Tel: 0841/93 02 23</p>
+<p><strong>Vizepräsident (Finanzen)</strong><br>
+Manfred Schlierf</p>
+</div>
+</div>
+<p class="muted">Quelle: <a href="https://www.mtv-in.de/hauptverein/geschaeftsstelle/" target="_blank">MTV 1881 Ingolstadt Geschäftsstelle</a></p></section><%- include('partials/footer') %>

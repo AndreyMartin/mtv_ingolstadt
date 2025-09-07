@@ -1,0 +1,15 @@
+<%- include('partials/header') %>
+<section class="container narrow"><h1 class="page-title">Trainerbereich</h1>
+<p class="muted">Einfacher Austausch (lokal gespeichert).</p>
+<form id="forumForm" class="filter" onsubmit="return sendMsg(event)">
+<input name="name" placeholder="Dein Name" required />
+<input name="text" placeholder="Kurz-Nachricht" required />
+<button class="btn btn-primary">Posten</button></form>
+<div id="forumList" class="forum-list"></div></section>
+<script>
+async function sendMsg(e){e.preventDefault();
+const fd=new FormData(document.getElementById('forumForm'));
+const body=Object.fromEntries(fd.entries());
+const res=await fetch('/api/forum',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});
+if(res.ok) location.reload(); else alert('Fehler beim Senden');}
+</script><%- include('partials/footer') %>

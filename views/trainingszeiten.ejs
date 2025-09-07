@@ -1,0 +1,1156 @@
+<%- include('partials/header') %>
+
+<section class="container narrow">
+    <h1 class="page-title">Trainingszeiten</h1>
+    
+    <!-- Test Button (temporär) -->
+    <div style="text-align: center; margin: 1rem 0;">
+        <button id="testModalBtn" style="background: var(--mtv-primary); color: white; border: none; padding: 0.5rem 1rem; border-radius: 0.5rem; cursor: pointer;">
+            Test Modal (D1-Jun.)
+        </button>
+    </div>
+    
+    <!-- Strukturierter Kalender -->
+    <div class="calendar-overview">
+        <h2 class="calendar-title">Trainingskalender - Übersicht</h2>
+        
+        <!-- Montag -->
+        <div class="calendar-day-section">
+            <h3 class="day-header">Montag</h3>
+            <div class="field-section">
+                <h4 class="field-title">🏟️ Kunstrasen</h4>
+                <div class="field-grid">
+                    <div class="field-half-section">
+                        <h5 class="half-title">Hälfte 1</h5>
+                        <div class="time-block">
+                            <span class="time-label">17:00 - 18:30</span>
+                            <div class="team-list">
+                                <span class="team-tag d1 clickable">D1-Jun.</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="field-half-section">
+                        <h5 class="half-title">Hälfte 2</h5>
+                        <div class="time-block">
+                            <span class="time-label">17:00 - 18:30</span>
+                            <div class="team-list">
+                                <span class="team-tag d2 clickable">D2-Jun.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="field-section">
+                <h4 class="field-title">🏟️ Nebenplatz</h4>
+                <div class="field-grid">
+                    <div class="field-half-section">
+                        <h5 class="half-title">Hälfte 1</h5>
+                        <div class="time-block">
+                            <span class="time-label">19:00 - 20:45</span>
+                            <div class="team-list">
+                                <span class="team-tag damen clickable">Damen</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="field-half-section">
+                        <h5 class="half-title">Hälfte 2</h5>
+                        <div class="time-block">
+                            <span class="time-label">17:00 - 18:30</span>
+                            <div class="team-list">
+                                <span class="team-tag c2 clickable">C2-Jun.</span>
+                            </div>
+                        </div>
+                        <div class="time-block">
+                            <span class="time-label">18:30 - 20:15</span>
+                            <div class="team-list">
+                                <span class="team-tag b-jun clickable">B-jun./w.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Dienstag -->
+        <div class="calendar-day-section">
+            <h3 class="day-header">Dienstag</h3>
+            <div class="field-section">
+                <h4 class="field-title">🏟️ Kunstrasen</h4>
+                <div class="field-grid">
+                    <div class="field-half-section">
+                        <h5 class="half-title">Hälfte 1</h5>
+                        <div class="time-block">
+                            <span class="time-label">16:30 - 18:00</span>
+                            <div class="team-list">
+                                <span class="team-tag e2 clickable">E2-Jun.</span>
+                            </div>
+                        </div>
+                        <div class="time-block">
+                            <span class="time-label">19:00 - 21:00</span>
+                            <div class="team-list">
+                                <span class="team-tag herren clickable">Herren</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="field-half-section">
+                        <h5 class="half-title">Hälfte 2</h5>
+                        <div class="time-block">
+                            <span class="time-label">16:30 - 18:00</span>
+                            <div class="team-list">
+                                <span class="team-tag e3 clickable">E3-Jun.</span>
+                            </div>
+                        </div>
+                        <div class="time-block">
+                            <span class="time-label">19:00 - 21:00</span>
+                            <div class="team-list">
+                                <span class="team-tag herren clickable">Herren</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="field-section">
+                <h4 class="field-title">🏟️ Nebenplatz</h4>
+                <div class="field-grid">
+                    <div class="field-half-section">
+                        <h5 class="half-title">Hälfte 1</h5>
+                        <div class="time-block">
+                            <span class="time-label">16:15 - 17:30</span>
+                            <div class="team-list">
+                                <span class="team-tag e4 clickable">E-4</span>
+                                <span class="team-tag f-jun clickable">F-Jun.</span>
+                            </div>
+                        </div>
+                        <div class="time-block">
+                            <span class="time-label">17:30 - 19:00</span>
+                            <div class="team-list">
+                                <span class="team-tag c1 clickable">C1-Jun.</span>
+                            </div>
+                        </div>
+                        <div class="time-block">
+                            <span class="time-label">19:00 - 21:00</span>
+                            <div class="team-list">
+                                <span class="team-tag herren clickable">Herren</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="field-half-section">
+                        <h5 class="half-title">Hälfte 2</h5>
+                        <div class="time-block">
+                            <span class="time-label">16:30 - 18:00</span>
+                            <div class="team-list">
+                                <span class="team-tag e1 clickable">E1-Jun.</span>
+                            </div>
+                        </div>
+                        <div class="time-block">
+                            <span class="time-label">19:00 - 21:00</span>
+                            <div class="team-list">
+                                <span class="team-tag herren clickable">Herren</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mittwoch -->
+        <div class="calendar-day-section">
+            <h3 class="day-header">Mittwoch</h3>
+            <div class="field-section">
+                <h4 class="field-title">🏟️ Kunstrasen</h4>
+                <div class="field-grid">
+                    <div class="field-half-section">
+                        <h5 class="half-title">Hälfte 1</h5>
+                        <div class="time-block">
+                            <span class="time-label">18:30 - 20:15</span>
+                            <div class="team-list">
+                                <span class="team-tag b-jun clickable">B-jun./w.</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="field-half-section">
+                        <h5 class="half-title">Hälfte 2</h5>
+                        <div class="time-block">
+                            <span class="time-label">17:15 - 18:45</span>
+                            <div class="team-list">
+                                <span class="team-tag c3 clickable">C3-Jun.</span>
+                            </div>
+                        </div>
+                        <div class="time-block">
+                            <span class="time-label">19:00 - 20:45</span>
+                            <div class="team-list">
+                                <span class="team-tag damen clickable">Damen</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="field-section">
+                <h4 class="field-title">🏟️ Nebenplatz</h4>
+                <div class="field-grid">
+                    <div class="field-half-section">
+                        <h5 class="half-title">Hälfte 1</h5>
+                        <div class="time-block">
+                            <span class="time-label">17:00 - 18:30</span>
+                            <div class="team-list">
+                                <span class="team-tag d1 clickable">D1-Jun.</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="field-half-section">
+                        <h5 class="half-title">Hälfte 2</h5>
+                        <div class="time-block">
+                            <span class="time-label">17:00 - 18:30</span>
+                            <div class="team-list">
+                                <span class="team-tag d2 clickable">D2-Jun.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Donnerstag -->
+        <div class="calendar-day-section">
+            <h3 class="day-header">Donnerstag</h3>
+            <div class="field-section">
+                <h4 class="field-title">🏟️ Kunstrasen</h4>
+                <div class="field-grid">
+                    <div class="field-half-section">
+                        <h5 class="half-title">Hälfte 1</h5>
+                        <div class="time-block">
+                            <span class="time-label">16:15 - 17:30</span>
+                            <div class="team-list">
+                                <span class="team-tag e4 clickable">E-4</span>
+                                <span class="team-tag f-jun clickable">F-Jun.</span>
+                            </div>
+                        </div>
+                        <div class="time-block">
+                            <span class="time-label">17:30 - 19:00</span>
+                            <div class="team-list">
+                                <span class="team-tag c1 clickable">C1-Jun.</span>
+                            </div>
+                        </div>
+                        <div class="time-block">
+                            <span class="time-label">19:00 - 21:00</span>
+                            <div class="team-list">
+                                <span class="team-tag herren clickable">Herren</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="field-half-section">
+                        <h5 class="half-title">Hälfte 2</h5>
+                        <div class="time-block">
+                            <span class="time-label">16:30 - 18:00</span>
+                            <div class="team-list">
+                                <span class="team-tag e1 clickable">E1-Jun.</span>
+                            </div>
+                        </div>
+                        <div class="time-block">
+                            <span class="time-label">19:00 - 21:00</span>
+                            <div class="team-list">
+                                <span class="team-tag herren clickable">Herren</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="field-section">
+                <h4 class="field-title">🏟️ Nebenplatz</h4>
+                <div class="field-grid">
+                    <div class="field-half-section">
+                        <h5 class="half-title">Hälfte 1</h5>
+                        <div class="time-block">
+                            <span class="time-label">16:30 - 18:00</span>
+                            <div class="team-list">
+                                <span class="team-tag e2 clickable">E2-Jun.</span>
+                            </div>
+                        </div>
+                        <div class="time-block">
+                            <span class="time-label">19:00 - 21:00</span>
+                            <div class="team-list">
+                                <span class="team-tag herren clickable">Herren</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="field-half-section">
+                        <h5 class="half-title">Hälfte 2</h5>
+                        <div class="time-block">
+                            <span class="time-label">16:30 - 18:00</span>
+                            <div class="team-list">
+                                <span class="team-tag e3 clickable">E3-Jun.</span>
+                            </div>
+                        </div>
+                        <div class="time-block">
+                            <span class="time-label">19:00 - 21:00</span>
+                            <div class="team-list">
+                                <span class="team-tag herren clickable">Herren</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Freitag -->
+        <div class="calendar-day-section">
+            <h3 class="day-header">Freitag</h3>
+            <div class="field-section">
+                <h4 class="field-title">🏟️ Kunstrasen</h4>
+                <div class="field-grid">
+                    <div class="field-half-section">
+                        <h5 class="half-title">Hälfte 1</h5>
+                        <div class="time-block">
+                            <span class="time-label">17:00 - 18:30</span>
+                            <div class="team-list">
+                                <span class="team-tag c2 clickable">C2-Jun.</span>
+                            </div>
+                        </div>
+                        <div class="time-block">
+                            <span class="time-label">20:15 - 21:00</span>
+                            <div class="team-list">
+                                <span class="team-tag herren clickable">Herren</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="field-half-section">
+                        <h5 class="half-title">Hälfte 2</h5>
+                        <div class="time-block">
+                            <span class="time-label">17:00 - 18:30</span>
+                            <div class="team-list">
+                                <span class="team-tag c3 clickable">C3-Jun.</span>
+                            </div>
+                        </div>
+                        <div class="time-block">
+                            <span class="time-label">19:00 - 21:00</span>
+                            <div class="team-list">
+                                <span class="team-tag herren clickable">Herren</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="field-section">
+                <h4 class="field-title">🏟️ Nebenplatz</h4>
+                <div class="field-grid">
+                    <div class="field-half-section">
+                        <h5 class="half-title">Hälfte 1</h5>
+                        <div class="time-block">
+                            <span class="time-label">18:30 - 20:15</span>
+                            <div class="team-list">
+                                <span class="team-tag ah-mtv clickable">AH-MTV</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="field-half-section">
+                        <h5 class="half-title">Hälfte 2</h5>
+                        <div class="time-block">
+                            <span class="time-label">18:30 - 20:15</span>
+                            <div class="team-list">
+                                <span class="team-tag ah-mtv clickable">AH-MTV</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="field-section">
+                <h4 class="field-title">🏟️ Stadion</h4>
+                <div class="field-grid">
+                    <div class="field-half-section">
+                        <h5 class="half-title">Ganzer Platz</h5>
+                        <div class="time-block">
+                            <span class="time-label">15:30 - 16:30</span>
+                            <div class="team-list">
+                                <span class="team-tag g-jun clickable">G-Jun.</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="field-half-section">
+                        <h5 class="half-title">-</h5>
+                        <div class="time-block empty">
+                            <span class="time-label">Frei</span>
+                            <div class="team-list">
+                                <span class="team-tag empty">Keine Belegung</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+
+        <!-- Legende -->
+        <div class="calendar-legend">
+            <h4>Legende</h4>
+            <div class="legend-items">
+                <div class="legend-item">
+                    <span class="legend-color g-jun"></span>
+                    <span>G-Jugend</span>
+                </div>
+                <div class="legend-item">
+                    <span class="legend-color f-jun"></span>
+                    <span>F-Jugend</span>
+                </div>
+                <div class="legend-item">
+                    <span class="legend-color e1"></span>
+                    <span>E1-Jugend</span>
+                </div>
+                <div class="legend-item">
+                    <span class="legend-color e2"></span>
+                    <span>E2-Jugend</span>
+                </div>
+                <div class="legend-item">
+                    <span class="legend-color e3"></span>
+                    <span>E3-Jugend</span>
+                </div>
+                <div class="legend-item">
+                    <span class="legend-color e4"></span>
+                    <span>E4-Jugend</span>
+                </div>
+                <div class="legend-item">
+                    <span class="legend-color d1"></span>
+                    <span>D1-Jugend</span>
+                </div>
+                <div class="legend-item">
+                    <span class="legend-color d2"></span>
+                    <span>D2-Jugend</span>
+                </div>
+                <div class="legend-item">
+                    <span class="legend-color c1"></span>
+                    <span>C1-Jugend</span>
+                </div>
+                <div class="legend-item">
+                    <span class="legend-color c2"></span>
+                    <span>C2-Jugend</span>
+                </div>
+                <div class="legend-item">
+                    <span class="legend-color c3"></span>
+                    <span>C3-Jugend</span>
+                </div>
+                <div class="legend-item">
+                    <span class="legend-color b-jun"></span>
+                    <span>B-Jugend</span>
+                </div>
+                <div class="legend-item">
+                    <span class="legend-color damen"></span>
+                    <span>Damen</span>
+                </div>
+                <div class="legend-item">
+                    <span class="legend-color herren"></span>
+                    <span>Herren</span>
+                </div>
+                <div class="legend-item">
+                    <span class="legend-color ah-mtv"></span>
+                    <span>AH-MTV</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Trainer Info Modal -->
+    <div id="trainerModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h3 id="modalTeamName"></h3>
+            <div id="modalTrainerInfo"></div>
+        </div>
+    </div>
+    
+    <div class="training-schedule">
+        <!-- Montag -->
+        <div class="schedule-section">
+            <h2 class="day-header">Montag</h2>
+            <div class="schedule-grid">
+                <div class="schedule-item">
+                    <div class="team-info">
+                        <h3>D1-Jun.</h3>
+                        <div class="field-time">Kunstrasen Hälfte 1 → 17:00 – 18:30</div>
+                    </div>
+                    <div class="trainer-info">
+                        <div class="trainer">
+                            <strong>Elvis Tatarevic</strong>
+                            <div class="contact">
+                                <a href="mailto:brdzo@web.de">brdzo@web.de</a>
+                                <span class="phone">01738157592</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="schedule-item">
+                    <div class="team-info">
+                        <h3>D2-Jun.</h3>
+                        <div class="field-time">Kunstrasen Hälfte 2 → 17:00 – 18:30</div>
+                    </div>
+                    <div class="trainer-info">
+                        <div class="trainer">
+                            <strong>Daniel Matasic</strong>
+                            <div class="contact">
+                                <a href="mailto:danimokhsa@web.de">danimokhsa@web.de</a>
+                                <span class="phone">17620512614</span>
+                            </div>
+                        </div>
+                        <div class="trainer">
+                            <strong>Gerry Grund</strong>
+                            <div class="contact">
+                                <a href="mailto:loregen_grund@yahoo.de">loregen_grund@yahoo.de</a>
+                                <span class="phone">015787514234</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="schedule-item">
+                    <div class="team-info">
+                        <h3>Damen</h3>
+                        <div class="field-time">Nebenplatz Hälfte 1 → 19:00 – 20:45</div>
+                    </div>
+                    <div class="trainer-info">
+                        <div class="trainer">
+                            <strong>Furkan Özarslan</strong>
+                            <div class="contact">
+                                <a href="mailto:furkan.ozarslan1907@gmail.com">furkan.ozarslan1907@gmail.com</a>
+                                <span class="phone">0176 19072023</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="schedule-item">
+                    <div class="team-info">
+                        <h3>C2-Jun.</h3>
+                        <div class="field-time">Nebenplatz Hälfte 2 → 17:00 – 18:30</div>
+                    </div>
+                    <div class="trainer-info">
+                        <div class="trainer">
+                            <strong>Karl Ettinger</strong>
+                            <div class="contact">
+                                <a href="mailto:mail@karl-ettinger.de">mail@karl-ettinger.de</a>
+                                <span class="phone">01792019956</span>
+                            </div>
+                        </div>
+                        <div class="trainer">
+                            <strong>Martin Erte</strong>
+                            <div class="contact">
+                                <a href="mailto:martin.erte@gmx.de">martin.erte@gmx.de</a>
+                                <span class="phone">016099149556</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="schedule-item">
+                    <div class="team-info">
+                        <h3>B-jun./w.</h3>
+                        <div class="field-time">Nebenplatz Hälfte 2 → 18:30 – 20:15</div>
+                    </div>
+                    <div class="trainer-info">
+                        <div class="trainer">
+                            <strong>Furkan Özarslan</strong>
+                            <div class="contact">
+                                <a href="mailto:furkan.ozarslan1907@gmail.com">furkan.ozarslan1907@gmail.com</a>
+                                <span class="phone">0176 19072023</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Dienstag -->
+        <div class="schedule-section">
+            <h2 class="day-header">Dienstag</h2>
+            <div class="schedule-grid">
+                <div class="schedule-item">
+                    <div class="team-info">
+                        <h3>E2-Jun.</h3>
+                        <div class="field-time">Kunstrasen Hälfte 1 → 16:30 – 18:00</div>
+                    </div>
+                    <div class="trainer-info">
+                        <div class="trainer">
+                            <strong>Fabian Reichenberger</strong>
+                            <div class="contact">
+                                <a href="mailto:fabio612@hotmail.de">fabio612@hotmail.de</a>
+                                <span class="phone">015162313935</span>
+                            </div>
+                        </div>
+                        <div class="trainer">
+                            <strong>Wolfgang Schirkonger (Jentner)</strong>
+                            <div class="contact">
+                                <a href="mailto:wolfgangjentner@web.de">wolfgangjentner@web.de</a>
+                                <span class="phone">01738192385</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="schedule-item">
+                    <div class="team-info">
+                        <h3>Herren</h3>
+                        <div class="field-time">Kunstrasen Hälfte 1 → 19:00 – 21:00</div>
+                        <div class="field-time">Kunstrasen Hälfte 2 → 19:00 – 21:00</div>
+                        <div class="field-time">Nebenplatz Hälfte 1 → 19:00 – 21:00</div>
+                        <div class="field-time">Nebenplatz Hälfte 2 → 19:00 – 21:00</div>
+                    </div>
+                    <div class="trainer-info">
+                        <div class="trainer">
+                            <strong>Luis Javier Gonzales Martin</strong>
+                            <div class="contact">
+                                <a href="mailto:lujagomar23@gmail.com">lujagomar23@gmail.com</a>
+                                <span class="phone">+34 681043553</span>
+                            </div>
+                        </div>
+                        <div class="trainer">
+                            <strong>Alfred Stolz</strong>
+                            <div class="contact">
+                                <a href="mailto:alfredstolz@gmx.de">alfredstolz@gmx.de</a>
+                                <span class="phone">01702744889</span>
+                            </div>
+                        </div>
+                        <div class="trainer">
+                            <strong>Harun Hüdaverdi</strong>
+                            <div class="contact">
+                                <a href="mailto:haruninho@hotmail.de">haruninho@hotmail.de</a>
+                                <span class="phone">01741878881</span>
+                            </div>
+                        </div>
+                        <div class="trainer">
+                            <strong>Deniz Aydin</strong>
+                            <div class="contact">
+                                <a href="mailto:denizaydin1000@gmail.com">denizaydin1000@gmail.com</a>
+                                <span class="phone">017645634026</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="schedule-item">
+                    <div class="team-info">
+                        <h3>E3-Jun.</h3>
+                        <div class="field-time">Kunstrasen Hälfte 2 → 16:30 – 18:00</div>
+                    </div>
+                    <div class="trainer-info">
+                        <div class="trainer">
+                            <strong>Adi Hodzic</strong>
+                            <div class="contact">
+                                <a href="mailto:adi-hodzic@web.de">adi-hodzic@web.de</a>
+                                <span class="phone">01729236716</span>
+                            </div>
+                        </div>
+                        <div class="trainer">
+                            <strong>Nedim Ramic</strong>
+                            <div class="contact">
+                                <a href="mailto:nedox87@web.de">nedox87@web.de</a>
+                                <span class="phone">015231961157</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="schedule-item">
+                    <div class="team-info">
+                        <h3>E-4</h3>
+                        <div class="field-time">Nebenplatz Hälfte 1 → 16:15 – 17:30</div>
+                    </div>
+                    <div class="trainer-info">
+                        <div class="trainer">
+                            <strong>Victor Balanica</strong>
+                            <div class="contact">
+                                <a href="mailto:vicord20011@gmail.com">vicord20011@gmail.com</a>
+                                <span class="phone">015222903931</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="schedule-item">
+                    <div class="team-info">
+                        <h3>F-Jun.</h3>
+                        <div class="field-time">Nebenplatz Hälfte 1 → 16:15 – 17:30</div>
+                    </div>
+                    <div class="trainer-info">
+                        <div class="trainer">
+                            <strong>Ismael Khan</strong>
+                            <div class="contact">
+                                <a href="mailto:ismaelkhan.in@gmail.com">ismaelkhan.in@gmail.com</a>
+                                <span class="phone">01706928663</span>
+                            </div>
+                        </div>
+                        <div class="trainer">
+                            <strong>Mohammad Zamiri</strong>
+                            <div class="contact">
+                                <a href="mailto:hanif.zamiri04@gmail.com">hanif.zamiri04@gmail.com</a>
+                                <span class="phone">017636322015</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="schedule-item">
+                    <div class="team-info">
+                        <h3>C1-Jun.</h3>
+                        <div class="field-time">Nebenplatz Hälfte 1 → 17:30 – 19:00</div>
+                    </div>
+                    <div class="trainer-info">
+                        <div class="trainer">
+                            <strong>Ivica Sucur</strong>
+                            <div class="contact">
+                                <a href="mailto:ivica.sucur83@gmail.com">ivica.sucur83@gmail.com</a>
+                                <span class="phone">01631546467</span>
+                            </div>
+                        </div>
+                        <div class="trainer">
+                            <strong>Tarik Boudjkhi</strong>
+                            <div class="contact">
+                                <a href="mailto:tarik.boudjkhi@gmail.com">tarik.boudjkhi@gmail.com</a>
+                                <span class="phone">015566299056</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="schedule-item">
+                    <div class="team-info">
+                        <h3>E1-Jun.</h3>
+                        <div class="field-time">Nebenplatz Hälfte 2 → 16:30 – 18:00</div>
+                    </div>
+                    <div class="trainer-info">
+                        <div class="trainer">
+                            <strong>Vahdet Demir</strong>
+                            <div class="contact">
+                                <a href="mailto:vahdet_demir@live.de">vahdet_demir@live.de</a>
+                                <span class="phone">01724250676</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mittwoch -->
+        <div class="schedule-section">
+            <h2 class="day-header">Mittwoch</h2>
+            <div class="schedule-grid">
+                <div class="schedule-item">
+                    <div class="team-info">
+                        <h3>B-jun./w.</h3>
+                        <div class="field-time">Kunstrasen Hälfte 1 → 18:30 – 20:15</div>
+                    </div>
+                    <div class="trainer-info">
+                        <div class="trainer">
+                            <strong>Furkan Özarslan</strong>
+                            <div class="contact">
+                                <a href="mailto:furkan.ozarslan1907@gmail.com">furkan.ozarslan1907@gmail.com</a>
+                                <span class="phone">0176 19072023</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="schedule-item">
+                    <div class="team-info">
+                        <h3>C3-Jun.</h3>
+                        <div class="field-time">Kunstrasen Hälfte 2 → 17:15 – 18:45</div>
+                    </div>
+                    <div class="trainer-info">
+                        <div class="trainer">
+                            <strong>Andrey Martin</strong>
+                            <div class="contact">
+                                <a href="mailto:andrey.martin@gmail.com">andrey.martin@gmail.com</a>
+                                <span class="phone">015202001408</span>
+                            </div>
+                        </div>
+                        <div class="trainer">
+                            <strong>Jana Marlow</strong>
+                            <div class="contact">
+                                <a href="mailto:jana.marlow@gmx.de">jana.marlow@gmx.de</a>
+                                <span class="phone">01741637551</span>
+                            </div>
+                        </div>
+                        <div class="trainer">
+                            <strong>Julian Montsch</strong>
+                            <div class="contact">
+                                <a href="mailto:julianmontsch20@gmail.com">julianmontsch20@gmail.com</a>
+                                <span class="phone">017674483514</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="schedule-item">
+                    <div class="team-info">
+                        <h3>Damen</h3>
+                        <div class="field-time">Kunstrasen Hälfte 2 → 19:00 – 20:45</div>
+                    </div>
+                    <div class="trainer-info">
+                        <div class="trainer">
+                            <strong>Furkan Özarslan</strong>
+                            <div class="contact">
+                                <a href="mailto:furkan.ozarslan1907@gmail.com">furkan.ozarslan1907@gmail.com</a>
+                                <span class="phone">0176 19072023</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="schedule-item">
+                    <div class="team-info">
+                        <h3>D1-Jun.</h3>
+                        <div class="field-time">Nebenplatz Hälfte 1 → 17:00 – 18:30</div>
+                    </div>
+                    <div class="trainer-info">
+                        <div class="trainer">
+                            <strong>Elvis Tatarevic</strong>
+                            <div class="contact">
+                                <a href="mailto:brdzo@web.de">brdzo@web.de</a>
+                                <span class="phone">01738157592</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="schedule-item">
+                    <div class="team-info">
+                        <h3>D2-Jun.</h3>
+                        <div class="field-time">Nebenplatz Hälfte 2 → 17:00 – 18:30</div>
+                    </div>
+                    <div class="trainer-info">
+                        <div class="trainer">
+                            <strong>Daniel Matasic</strong>
+                            <div class="contact">
+                                <a href="mailto:danimokhsa@web.de">danimokhsa@web.de</a>
+                                <span class="phone">17620512614</span>
+                            </div>
+                        </div>
+                        <div class="trainer">
+                            <strong>Gerry Grund</strong>
+                            <div class="contact">
+                                <a href="mailto:loregen_grund@yahoo.de">loregen_grund@yahoo.de</a>
+                                <span class="phone">015787514234</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Donnerstag -->
+        <div class="schedule-section">
+            <h2 class="day-header">Donnerstag</h2>
+            <div class="schedule-grid">
+                <div class="schedule-item">
+                    <div class="team-info">
+                        <h3>E-4</h3>
+                        <div class="field-time">Kunstrasen Hälfte 1 → 16:15 – 17:30</div>
+                    </div>
+                    <div class="trainer-info">
+                        <div class="trainer">
+                            <strong>Victor Balanica</strong>
+                            <div class="contact">
+                                <a href="mailto:vicord20011@gmail.com">vicord20011@gmail.com</a>
+                                <span class="phone">015222903931</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="schedule-item">
+                    <div class="team-info">
+                        <h3>F-Jun.</h3>
+                        <div class="field-time">Kunstrasen Hälfte 1 → 16:15 – 17:30</div>
+                    </div>
+                    <div class="trainer-info">
+                        <div class="trainer">
+                            <strong>Ismael Khan</strong>
+                            <div class="contact">
+                                <a href="mailto:ismaelkhan.in@gmail.com">ismaelkhan.in@gmail.com</a>
+                                <span class="phone">01706928663</span>
+                            </div>
+                        </div>
+                        <div class="trainer">
+                            <strong>Mohammad Zamiri</strong>
+                            <div class="contact">
+                                <a href="mailto:hanif.zamiri04@gmail.com">hanif.zamiri04@gmail.com</a>
+                                <span class="phone">017636322015</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="schedule-item">
+                    <div class="team-info">
+                        <h3>C1-Jun.</h3>
+                        <div class="field-time">Kunstrasen Hälfte 1 → 17:30 – 19:00</div>
+                    </div>
+                    <div class="trainer-info">
+                        <div class="trainer">
+                            <strong>Ivica Sucur</strong>
+                            <div class="contact">
+                                <a href="mailto:ivica.sucur83@gmail.com">ivica.sucur83@gmail.com</a>
+                                <span class="phone">01631546467</span>
+                            </div>
+                        </div>
+                        <div class="trainer">
+                            <strong>Tarik Boudjkhi</strong>
+                            <div class="contact">
+                                <a href="mailto:tarik.boudjkhi@gmail.com">tarik.boudjkhi@gmail.com</a>
+                                <span class="phone">015566299056</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="schedule-item">
+                    <div class="team-info">
+                        <h3>E1-Jun.</h3>
+                        <div class="field-time">Kunstrasen Hälfte 2 → 16:30 – 18:00</div>
+                    </div>
+                    <div class="trainer-info">
+                        <div class="trainer">
+                            <strong>Vahdet Demir</strong>
+                            <div class="contact">
+                                <a href="mailto:vahdet_demir@live.de">vahdet_demir@live.de</a>
+                                <span class="phone">01724250676</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="schedule-item">
+                    <div class="team-info">
+                        <h3>E2-Jun.</h3>
+                        <div class="field-time">Nebenplatz Hälfte 1 → 16:30 – 18:00</div>
+                    </div>
+                    <div class="trainer-info">
+                        <div class="trainer">
+                            <strong>Fabian Reichenberger</strong>
+                            <div class="contact">
+                                <a href="mailto:fabio612@hotmail.de">fabio612@hotmail.de</a>
+                                <span class="phone">015162313935</span>
+                            </div>
+                        </div>
+                        <div class="trainer">
+                            <strong>Wolfgang Schirkonger (Jentner)</strong>
+                            <div class="contact">
+                                <a href="mailto:wolfgangjentner@web.de">wolfgangjentner@web.de</a>
+                                <span class="phone">01738192385</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="schedule-item">
+                    <div class="team-info">
+                        <h3>E3-Jun.</h3>
+                        <div class="field-time">Nebenplatz Hälfte 2 → 16:30 – 18:00</div>
+                    </div>
+                    <div class="trainer-info">
+                        <div class="trainer">
+                            <strong>Adi Hodzic</strong>
+                            <div class="contact">
+                                <a href="mailto:adi-hodzic@web.de">adi-hodzic@web.de</a>
+                                <span class="phone">01729236716</span>
+                            </div>
+                        </div>
+                        <div class="trainer">
+                            <strong>Nedim Ramic</strong>
+                            <div class="contact">
+                                <a href="mailto:nedox87@web.de">nedox87@web.de</a>
+                                <span class="phone">015231961157</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="schedule-item">
+                    <div class="team-info">
+                        <h3>Herren</h3>
+                        <div class="field-time">Kunstrasen Hälfte 1 → 19:00 – 21:00</div>
+                        <div class="field-time">Kunstrasen Hälfte 2 → 19:00 – 21:00</div>
+                        <div class="field-time">Nebenplatz Hälfte 1 → 19:00 – 21:00</div>
+                        <div class="field-time">Nebenplatz Hälfte 2 → 19:00 – 21:00</div>
+                    </div>
+                    <div class="trainer-info">
+                        <div class="trainer">
+                            <strong>Luis Javier Gonzales Martin</strong>
+                            <div class="contact">
+                                <a href="mailto:lujagomar23@gmail.com">lujagomar23@gmail.com</a>
+                                <span class="phone">+34 681043553</span>
+                            </div>
+                        </div>
+                        <div class="trainer">
+                            <strong>Alfred Stolz</strong>
+                            <div class="contact">
+                                <a href="mailto:alfredstolz@gmx.de">alfredstolz@gmx.de</a>
+                                <span class="phone">01702744889</span>
+                            </div>
+                        </div>
+                        <div class="trainer">
+                            <strong>Harun Hüdaverdi</strong>
+                            <div class="contact">
+                                <a href="mailto:haruninho@hotmail.de">haruninho@hotmail.de</a>
+                                <span class="phone">01741878881</span>
+                            </div>
+                        </div>
+                        <div class="trainer">
+                            <strong>Deniz Aydin</strong>
+                            <div class="contact">
+                                <a href="mailto:denizaydin1000@gmail.com">denizaydin1000@gmail.com</a>
+                                <span class="phone">017645634026</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Freitag -->
+        <div class="schedule-section">
+            <h2 class="day-header">Freitag</h2>
+            <div class="schedule-grid">
+                <div class="schedule-item">
+                    <div class="team-info">
+                        <h3>C2-Jun.</h3>
+                        <div class="field-time">Kunstrasen Hälfte 1 → 17:00 – 18:30</div>
+                    </div>
+                    <div class="trainer-info">
+                        <div class="trainer">
+                            <strong>Karl Ettinger</strong>
+                            <div class="contact">
+                                <a href="mailto:mail@karl-ettinger.de">mail@karl-ettinger.de</a>
+                                <span class="phone">01792019956</span>
+                            </div>
+                        </div>
+                        <div class="trainer">
+                            <strong>Martin Erte</strong>
+                            <div class="contact">
+                                <a href="mailto:martin.erte@gmx.de">martin.erte@gmx.de</a>
+                                <span class="phone">016099149556</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="schedule-item">
+                    <div class="team-info">
+                        <h3>Herren</h3>
+                        <div class="field-time">Kunstrasen Hälfte 1 → 20:15 – 21:00</div>
+                        <div class="field-time">Kunstrasen Hälfte 2 → 19:00 – 21:00</div>
+                    </div>
+                    <div class="trainer-info">
+                        <div class="trainer">
+                            <strong>Luis Javier Gonzales Martin</strong>
+                            <div class="contact">
+                                <a href="mailto:lujagomar23@gmail.com">lujagomar23@gmail.com</a>
+                                <span class="phone">+34 681043553</span>
+                            </div>
+                        </div>
+                        <div class="trainer">
+                            <strong>Alfred Stolz</strong>
+                            <div class="contact">
+                                <a href="mailto:alfredstolz@gmx.de">alfredstolz@gmx.de</a>
+                                <span class="phone">01702744889</span>
+                            </div>
+                        </div>
+                        <div class="trainer">
+                            <strong>Harun Hüdaverdi</strong>
+                            <div class="contact">
+                                <a href="mailto:haruninho@hotmail.de">haruninho@hotmail.de</a>
+                                <span class="phone">01741878881</span>
+                            </div>
+                        </div>
+                        <div class="trainer">
+                            <strong>Deniz Aydin</strong>
+                            <div class="contact">
+                                <a href="mailto:denizaydin1000@gmail.com">denizaydin1000@gmail.com</a>
+                                <span class="phone">017645634026</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="schedule-item">
+                    <div class="team-info">
+                        <h3>AH-MTV</h3>
+                        <div class="field-time">Nebenplatz Hälfte 1 → 18:30 – 20:15</div>
+                        <div class="field-time">Nebenplatz Hälfte 2 → 18:30 – 20:15</div>
+                    </div>
+                    <div class="trainer-info">
+                        <div class="trainer">
+                            <strong>Alte Herren</strong>
+                            <div class="contact">
+                                <span class="phone">Keine Trainer-Info verfügbar</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="schedule-item">
+                    <div class="team-info">
+                        <h3>C3-Jun.</h3>
+                        <div class="field-time">Kunstrasen Hälfte 2 → 17:00 – 18:30</div>
+                    </div>
+                    <div class="trainer-info">
+                        <div class="trainer">
+                            <strong>Andrey Martin</strong>
+                            <div class="contact">
+                                <a href="mailto:andrey.martin@gmail.com">andrey.martin@gmail.com</a>
+                                <span class="phone">015202001408</span>
+                            </div>
+                        </div>
+                        <div class="trainer">
+                            <strong>Jana Marlow</strong>
+                            <div class="contact">
+                                <a href="mailto:jana.marlow@gmx.de">jana.marlow@gmx.de</a>
+                                <span class="phone">01741637551</span>
+                            </div>
+                        </div>
+                        <div class="trainer">
+                            <strong>Julian Montsch</strong>
+                            <div class="contact">
+                                <a href="mailto:julianmontsch20@gmail.com">julianmontsch20@gmail.com</a>
+                                <span class="phone">017674483514</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="schedule-item">
+                    <div class="team-info">
+                        <h3>G-Jun.</h3>
+                        <div class="field-time">Stadion → 15:30 – 16:30</div>
+                    </div>
+                    <div class="trainer-info">
+                        <div class="trainer">
+                            <strong>G-Jugend</strong>
+                            <div class="contact">
+                                <span class="phone">Keine Trainer-Info verfügbar</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="info-box">
+        <h3>Wichtige Hinweise</h3>
+        <ul>
+            <li>Bitte pünktlich erscheinen</li>
+            <li>Sportkleidung und Getränke mitbringen</li>
+            <li>Bei Fragen zu den Trainingszeiten wenden Sie sich an die jeweiligen Trainer</li>
+            <li>Änderungen werden rechtzeitig bekannt gegeben</li>
+        </ul>
+    </div>
+
+    <div class="contact-info">
+        <h3>Kontakt für allgemeine Fragen</h3>
+        <p>Bei Fragen zu den Trainingszeiten wenden Sie sich bitte an:</p>
+        <p><strong>E-Mail:</strong> info@mtv-in.de</p>
+        <p><strong>Telefon:</strong> 0841 – 34 633</p>
+    </div>
+</section>
+
+<script src="/js/trainer-modal.js"></script>
+
+<%- include('partials/footer') %>
